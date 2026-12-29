@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 9 Opções de Jogo de tabuada online dúvidas frequentes Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 9 Opções de Jogo de tabuada online dúvidas frequentes Que Valem Cada Centavo"
 pubDate: "2026-12-29"
-heroImage: "/images/guia-de-custo-beneficio-9-opcoes-de-jogo-de-tabuada-online-duvidas-frequentes-qu.jpg"
+heroImage: "https://images.pexels.com/photos/17955570/pexels-photo-17955570.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "jogos educativos matematica"

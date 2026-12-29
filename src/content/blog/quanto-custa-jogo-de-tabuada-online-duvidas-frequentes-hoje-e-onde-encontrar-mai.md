@@ -2,7 +2,7 @@
 title: "Quanto Custa Jogo de tabuada online dúvidas frequentes Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Jogo de tabuada online dúvidas frequentes Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-29"
-heroImage: "/images/quanto-custa-jogo-de-tabuada-online-duvidas-frequentes-hoje-e-onde-encontrar-mai.jpg"
+heroImage: "https://images.pexels.com/photos/30799484/pexels-photo-30799484.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada kids"
   - "matematica com jogos online"

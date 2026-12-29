@@ -2,7 +2,7 @@
 title: "Jogo de tabuada online guia de compra: Como escolher a melhor plataforma educativa hoje"
 description: "Jogo de tabuada online guia de compra: Como escolher a melhor plataforma educativa hoje"
 pubDate: "2026-12-29"
-heroImage: "/images/jogo-de-tabuada-online-guia-de-compra-como-escolher-a-melhor-plataforma-educativ.jpg"
+heroImage: "https://images.pexels.com/photos/278890/pexels-photo-278890.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos de aprendizagem da matemática"

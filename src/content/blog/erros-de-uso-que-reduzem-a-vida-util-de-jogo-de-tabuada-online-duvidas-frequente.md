@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Jogo de tabuada online dúvidas frequentes"
 description: "Descubra os principais erros que reduzem a vida útil do jogo de tabuada online e aprenda como escolher o melhor para seus filhos."
 pubDate: "2026-12-29"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-jogo-de-tabuada-online-duvidas-frequente.jpg"
+heroImage: "https://images.pexels.com/photos/39529031/pexels-photo-39529031.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Jogo Tabuada Online"
   - "Educação Matemática Infantil"

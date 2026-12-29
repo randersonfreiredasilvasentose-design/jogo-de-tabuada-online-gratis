@@ -2,7 +2,7 @@
 title: "Testei Jogo de tabuada online dúvidas frequentes por 30 Dias: O Que Realmente Importa"
 description: "Testei Jogo de tabuada online dúvidas frequentes por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-29"
-heroImage: "/images/testei-jogo-de-tabuada-online-duvidas-frequentes-por-30-dias-o-que-realmente-imp.jpg"
+heroImage: "https://images.pexels.com/photos/5412108/pexels-photo-5412108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos"

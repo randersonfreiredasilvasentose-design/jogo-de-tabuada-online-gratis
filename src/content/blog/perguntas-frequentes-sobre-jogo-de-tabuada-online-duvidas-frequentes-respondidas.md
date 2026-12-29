@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Jogo de tabuada online dúvidas frequentes Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Jogo de tabuada online dúvidas frequentes Respondidas por Especialistas"
 pubDate: "2026-12-29"
-heroImage: "/images/perguntas-frequentes-sobre-jogo-de-tabuada-online-duvidas-frequentes-respondidas.jpg"
+heroImage: "https://images.pexels.com/photos/5428832/pexels-photo-5428832.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo online tabuada"
   - "aprendizado matemático crianças"

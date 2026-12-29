@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Jogo de tabuada online dúvidas frequentes Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Jogo de tabuada online dúvidas frequentes Comum de um Profissional"
 pubDate: "2026-12-29"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-jogo-de-tabuada-online-duvidas-frequentes-.jpg"
+heroImage: "https://images.pexels.com/photos/5412108/pexels-photo-5412108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "matemática infantil"

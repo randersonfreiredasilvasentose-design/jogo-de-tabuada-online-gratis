@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Jogo de tabuada online dúvidas frequentes em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Jogo de tabuada online dúvidas frequentes em 2026? Análise Sincera"
 pubDate: "2026-12-29"
-heroImage: "/images/vale-a-pena-comprar-jogo-de-tabuada-online-duvidas-frequentes-em-2026-analise-si.jpg"
+heroImage: "https://images.pexels.com/photos/5412230/pexels-photo-5412230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo online"
   - "tabuada"

@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 12 Destaques em Jogo de tabuada online dúvidas frequentes"
 description: "Ranking Atualizado: Top 12 Destaques em Jogo de tabuada online dúvidas frequentes"
 pubDate: "2026-12-29"
-heroImage: "/images/ranking-atualizado-top-12-destaques-em-jogo-de-tabuada-online-duvidas-frequentes.jpg"
+heroImage: "https://images.pexels.com/photos/4913769/pexels-photo-4913769.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos para crianças"

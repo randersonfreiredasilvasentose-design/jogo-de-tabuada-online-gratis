@@ -2,7 +2,7 @@
 title: "Iniciante em Jogo de tabuada online dúvidas frequentes? Comece por Este Roteiro Simples"
 description: "Iniciante em Jogo de tabuada online dúvidas frequentes? Comece por Este Roteiro Simples"
 pubDate: "2026-12-29"
-heroImage: "/images/iniciante-em-jogo-de-tabuada-online-duvidas-frequentes-comece-por-este-roteiro-s.jpg"
+heroImage: "https://images.pexels.com/photos/267367/pexels-photo-267367.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "ensino da matematica através de jogos"

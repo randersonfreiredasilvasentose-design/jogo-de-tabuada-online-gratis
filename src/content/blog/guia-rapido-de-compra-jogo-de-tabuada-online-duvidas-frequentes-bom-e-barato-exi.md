@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Jogo de tabuada online dúvidas frequentes Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Jogo de tabuada online dúvidas frequentes Bom e Barato Existe?"
 pubDate: "2026-12-29"
-heroImage: "/images/guia-rapido-de-compra-jogo-de-tabuada-online-duvidas-frequentes-bom-e-barato-exi.jpg"
+heroImage: "https://images.pexels.com/photos/18512831/pexels-photo-18512831.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos de aprendizagem gratuitos"

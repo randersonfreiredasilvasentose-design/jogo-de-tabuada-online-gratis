@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Jogo de tabuada online dúvidas frequentes por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Jogo de tabuada online dúvidas frequentes por Muito Mais Tempo"
 pubDate: "2026-12-29"
-heroImage: "/images/dicas-praticas-para-aproveitar-jogo-de-tabuada-online-duvidas-frequentes-por-mui.jpg"
+heroImage: "https://images.pexels.com/photos/5412108/pexels-photo-5412108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo de tabuada"
   - "aprendizado online"

@@ -2,7 +2,7 @@
 title: "Manutenção de Jogo de tabuada online dúvidas frequentes: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Jogo de tabuada online dúvidas frequentes: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-29"
-heroImage: "/images/manutencao-de-jogo-de-tabuada-online-duvidas-frequentes-cuidados-simples-que-evi.jpg"
+heroImage: "https://images.pexels.com/photos/211122/pexels-photo-211122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos matemática"

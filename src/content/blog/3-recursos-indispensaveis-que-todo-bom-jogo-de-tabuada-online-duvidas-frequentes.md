@@ -2,7 +2,7 @@
 title: "3 Recursos Indispensáveis que Todo Bom Jogo de tabuada online dúvidas frequentes Precisa Ter"
 description: "Descubra os três recursos essenciais que todo jogo online de tabuada deveria ter para melhorar a aprendizagem e o desempenho dos alunos. Nossa análise detalhada ajuda você a tomar uma decisão informada."
 pubDate: "2026-12-29"
-heroImage: "/images/3-recursos-indispensaveis-que-todo-bom-jogo-de-tabuada-online-duvidas-frequentes.jpg"
+heroImage: "https://images.pexels.com/photos/38918754/pexels-photo-38918754.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada"
   - "aprendizagem interativa"
