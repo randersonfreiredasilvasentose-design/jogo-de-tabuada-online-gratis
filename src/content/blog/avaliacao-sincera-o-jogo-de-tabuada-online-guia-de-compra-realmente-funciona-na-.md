@@ -2,7 +2,7 @@
 title: "Avaliação sincera: O Jogo de tabuada online guia de compra realmente funciona na prática?"
 description: "Avaliação sincera: O Jogo de tabuada online guia de compra realmente funciona na prática?"
 pubDate: "2026-12-29"
-heroImage: "/images/avaliacao-sincera-o-jogo-de-tabuada-online-guia-de-compra-realmente-funciona-na-.jpg"
+heroImage: "https://images.pexels.com/photos/9278714/pexels-photo-9278714.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado matemático"
   - "tabuada online"

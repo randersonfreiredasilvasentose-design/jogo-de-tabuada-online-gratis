@@ -2,7 +2,7 @@
 title: "Erros fatais ao usar um Jogo de tabuada online guia de compra que os pais ignoram"
 description: "Evite erros comuns ao escolher um jogo de tabuada online para seus filhos. Descubra os critérios práticos e as melhores opções disponíveis."
 pubDate: "2026-12-29"
-heroImage: "/images/erros-fatais-ao-usar-um-jogo-de-tabuada-online-guia-de-compra-que-os-pais-ignora.jpg"
+heroImage: "https://images.pexels.com/photos/30831926/pexels-photo-30831926.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogo educativo matemática"

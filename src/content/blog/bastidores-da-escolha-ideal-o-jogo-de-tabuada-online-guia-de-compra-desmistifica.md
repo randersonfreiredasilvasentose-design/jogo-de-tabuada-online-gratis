@@ -2,7 +2,7 @@
 title: "Bastidores da escolha ideal: O Jogo de tabuada online guia de compra desmistificado"
 description: "Bastidores da escolha ideal: O Jogo de tabuada online guia de compra desmistificado"
 pubDate: "2026-12-29"
-heroImage: "/images/bastidores-da-escolha-ideal-o-jogo-de-tabuada-online-guia-de-compra-desmistifica.jpg"
+heroImage: "https://images.pexels.com/photos/6028632/pexels-photo-6028632.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem matemática"
   - "jogos educativos online"

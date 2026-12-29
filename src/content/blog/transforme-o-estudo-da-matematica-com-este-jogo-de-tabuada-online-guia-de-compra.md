@@ -2,7 +2,7 @@
 title: "Transforme o estudo da matemática com este Jogo de tabuada online guia de compra inovador"
 description: "Transforme o estudo da matemática com este Jogo de tabuada online guia de compra inovador"
 pubDate: "2026-12-29"
-heroImage: "/images/transforme-o-estudo-da-matematica-com-este-jogo-de-tabuada-online-guia-de-compra.jpg"
+heroImage: "https://images.pexels.com/photos/27264796/pexels-photo-27264796.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogo de matematica para crianças"

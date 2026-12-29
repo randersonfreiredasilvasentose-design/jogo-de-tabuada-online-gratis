@@ -2,7 +2,7 @@
 title: "Maximize os resultados educacionais aplicando este Jogo de tabuada online guia de compra"
 description: "元描述：使用完美的在线乘法表游戏提高孩子的数学技能，发现如何选择最佳选项并最大化教育成果。| 提供140-160字符的元描述，吸引读者点击。"
 pubDate: "2026-12-29"
-heroImage: "/images/maximize-os-resultados-educacionais-aplicando-este-jogo-de-tabuada-online-guia-d.jpg"
+heroImage: "https://images.pexels.com/photos/18512831/pexels-photo-18512831.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "标签1"
   - "标签2"

@@ -2,7 +2,7 @@
 title: "Tendências de tecnologia educacional destacadas no Jogo de tabuada online guia de compra"
 description: "Tendências de tecnologia educacional destacadas no Jogo de tabuada online guia de compra"
 pubDate: "2026-12-29"
-heroImage: "/images/tendencias-de-tecnologia-educacional-destacadas-no-jogo-de-tabuada-online-guia-d.jpg"
+heroImage: "https://images.pexels.com/photos/18512831/pexels-photo-18512831.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tecnologia educacional"
   - "jogos pedagógicos"

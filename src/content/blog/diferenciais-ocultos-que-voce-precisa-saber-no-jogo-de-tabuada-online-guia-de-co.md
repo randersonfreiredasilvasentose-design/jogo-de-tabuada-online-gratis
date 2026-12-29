@@ -2,7 +2,7 @@
 title: "Diferenciais ocultos que você precisa saber no Jogo de tabuada online guia de compra"
 description: "Diferenciais ocultos que você precisa saber no Jogo de tabuada online guia de compra"
 pubDate: "2026-12-29"
-heroImage: "/images/diferenciais-ocultos-que-voce-precisa-saber-no-jogo-de-tabuada-online-guia-de-co.jpg"
+heroImage: "https://images.pexels.com/photos/5412108/pexels-photo-5412108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada"
   - "jogos educativos online"

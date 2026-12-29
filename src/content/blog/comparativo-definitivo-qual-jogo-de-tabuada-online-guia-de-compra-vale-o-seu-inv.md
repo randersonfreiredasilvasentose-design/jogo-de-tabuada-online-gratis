@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: Qual Jogo de tabuada online guia de compra vale o seu investimento?"
 description: "Comparativo definitivo: Qual Jogo de tabuada online guia de compra vale o seu investimento?"
 pubDate: "2026-12-29"
-heroImage: "/images/comparativo-definitivo-qual-jogo-de-tabuada-online-guia-de-compra-vale-o-seu-inv.jpg"
+heroImage: "https://images.pexels.com/photos/30831926/pexels-photo-30831926.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "aprendizagem matematica crianças"

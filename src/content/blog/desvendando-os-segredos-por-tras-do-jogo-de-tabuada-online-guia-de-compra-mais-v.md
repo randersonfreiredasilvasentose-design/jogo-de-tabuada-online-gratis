@@ -2,7 +2,7 @@
 title: "Desvendando os segredos por trás do Jogo de tabuada online guia de compra mais vendido"
 description: "Desvendando os segredos por trás do Jogo de tabuada online guia de compra mais vendido"
 pubDate: "2026-12-29"
-heroImage: "/images/desvendando-os-segredos-por-tras-do-jogo-de-tabuada-online-guia-de-compra-mais-v.jpg"
+heroImage: "https://images.pexels.com/photos/5412110/pexels-photo-5412110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos matemática crianças"

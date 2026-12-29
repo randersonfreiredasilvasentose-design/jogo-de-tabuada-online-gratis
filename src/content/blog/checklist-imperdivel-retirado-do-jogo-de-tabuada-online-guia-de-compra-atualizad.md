@@ -2,7 +2,7 @@
 title: "Checklist imperdível retirado do Jogo de tabuada online guia de compra atualizado"
 description: "Checklist imperdível retirado do Jogo de tabuada online guia de compra atualizado"
 pubDate: "2026-12-29"
-heroImage: "/images/checklist-imperdivel-retirado-do-jogo-de-tabuada-online-guia-de-compra-atualizad.jpg"
+heroImage: "https://images.pexels.com/photos/33266834/pexels-photo-33266834.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos para crianças"

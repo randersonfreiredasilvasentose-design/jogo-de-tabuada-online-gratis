@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre o Jogo de tabuada online guia de compra revelados por especialistas"
 description: "Mitos e verdades sobre o Jogo de tabuada online guia de compra revelados por especialistas"
 pubDate: "2026-12-29"
-heroImage: "/images/mitos-e-verdades-sobre-o-jogo-de-tabuada-online-guia-de-compra-revelados-por-esp.jpg"
+heroImage: "https://images.pexels.com/photos/9540539/pexels-photo-9540539.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mitos"
   - "verdades"

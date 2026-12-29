@@ -2,7 +2,7 @@
 title: "Estratégias avançadas baseadas no Jogo de tabuada online guia de compra para infoprodutos"
 description: "Estratégias avançadas baseadas no Jogo de tabuada online guia de compra para infoprodutos"
 pubDate: "2026-12-29"
-heroImage: "/images/estrategias-avancadas-baseadas-no-jogo-de-tabuada-online-guia-de-compra-para-inf.jpg"
+heroImage: "https://images.pexels.com/photos/139392/checkmate-chess-resignation-conflict-139392.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo de tabuada online"
   - "infoprodutos educativos"

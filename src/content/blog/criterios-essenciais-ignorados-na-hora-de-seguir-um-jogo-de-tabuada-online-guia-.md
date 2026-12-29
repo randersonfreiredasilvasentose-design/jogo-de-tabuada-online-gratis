@@ -2,7 +2,7 @@
 title: "Critérios essenciais ignorados na hora de seguir um Jogo de tabuada online guia de compra"
 description: "Critérios essenciais ignorados na hora de seguir um Jogo de tabuada online guia de compra"
 pubDate: "2026-12-29"
-heroImage: "/images/criterios-essenciais-ignorados-na-hora-de-seguir-um-jogo-de-tabuada-online-guia-.jpg"
+heroImage: "https://images.pexels.com/photos/36217104/pexels-photo-36217104.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "educação infantil"

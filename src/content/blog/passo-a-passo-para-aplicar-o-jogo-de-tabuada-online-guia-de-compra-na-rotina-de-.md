@@ -2,7 +2,7 @@
 title: "Passo a passo para aplicar o Jogo de tabuada online guia de compra na rotina de estudos"
 description: "Passo a passo para aplicar o Jogo de tabuada online guia de compra na rotina de estudos"
 pubDate: "2026-12-29"
-heroImage: "/images/passo-a-passo-para-aplicar-o-jogo-de-tabuada-online-guia-de-compra-na-rotina-de-.jpg"
+heroImage: "https://images.pexels.com/photos/5412230/pexels-photo-5412230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "aprendizado matemática crianças"

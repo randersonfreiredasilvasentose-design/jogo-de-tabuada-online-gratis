@@ -2,7 +2,7 @@
 title: "Como economizar tempo e dinheiro usando o Jogo de tabuada online guia de compra certo"
 description: "Como economizar tempo e dinheiro usando o Jogo de tabuada online guia de compra certo"
 pubDate: "2026-12-29"
-heroImage: "/images/como-economizar-tempo-e-dinheiro-usando-o-jogo-de-tabuada-online-guia-de-compra-.jpg"
+heroImage: "https://images.pexels.com/photos/6609234/pexels-photo-6609234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "economizar"

@@ -2,7 +2,7 @@
 title: "Jogo de tabuada online erros comuns: por que seu filho continua errando?"
 description: "Jogo de tabuada online erros comuns: por que seu filho continua errando?"
 pubDate: "2026-12-29"
-heroImage: "/images/jogo-de-tabuada-online-erros-comuns-por-que-seu-filho-continua-errando.jpg"
+heroImage: "https://images.pexels.com/photos/7939943/pexels-photo-7939943.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem online"
   - "jogos interativos"

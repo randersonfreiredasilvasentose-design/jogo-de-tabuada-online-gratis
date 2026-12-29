@@ -2,7 +2,7 @@
 title: "Qual o impacto real de um Jogo de tabuada online guia de compra no desenvolvimento escolar?"
 description: "Descubra como um jogo online de tabuada pode revolucionar o desenvolvimento escolar dos seus filhos. Conheça os prós e contras e faça uma compra informada."
 pubDate: "2026-12-29"
-heroImage: "/images/qual-o-impacto-real-de-um-jogo-de-tabuada-online-guia-de-compra-no-desenvolvimen.jpg"
+heroImage: "https://images.pexels.com/photos/4172985/pexels-photo-4172985.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "educação matemática crianças"

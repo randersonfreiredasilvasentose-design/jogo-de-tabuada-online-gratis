@@ -2,7 +2,7 @@
 title: "Por que todo professor deveria ler este Jogo de tabuada online guia de compra"
 description: "Por que todo professor deveria ler este Jogo de tabuada online guia de compra"
 pubDate: "2026-12-29"
-heroImage: "/images/por-que-todo-professor-deveria-ler-este-jogo-de-tabuada-online-guia-de-compra.jpg"
+heroImage: "https://images.pexels.com/photos/8472919/pexels-photo-8472919.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "educação matemática interativa"

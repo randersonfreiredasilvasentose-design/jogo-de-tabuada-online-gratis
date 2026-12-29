@@ -2,7 +2,7 @@
 title: "Análise crítica do Jogo de tabuada online guia de compra para impulsionar o aprendizado infantil"
 description: "Análise crítica do Jogo de tabuada online guia de compra para impulsionar o aprendizado infantil"
 pubDate: "2026-12-29"
-heroImage: "/images/analise-critica-do-jogo-de-tabuada-online-guia-de-compra-para-impulsionar-o-apre.jpg"
+heroImage: "https://images.pexels.com/photos/7015908/pexels-photo-7015908.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos para crianças"
