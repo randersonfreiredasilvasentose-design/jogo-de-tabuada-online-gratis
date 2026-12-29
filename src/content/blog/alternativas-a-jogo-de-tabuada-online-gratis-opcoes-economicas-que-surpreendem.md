@@ -2,7 +2,7 @@
 title: "Alternativas a Jogo de tabuada online grátis: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Jogo de tabuada online grátis: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-29"
-heroImage: "/images/alternativas-a-jogo-de-tabuada-online-gratis-opcoes-economicas-que-surpreendem.jpg"
+heroImage: "https://images.pexels.com/photos/31916805/pexels-photo-31916805.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online grátis"
   - "alternativas matemática infantil"

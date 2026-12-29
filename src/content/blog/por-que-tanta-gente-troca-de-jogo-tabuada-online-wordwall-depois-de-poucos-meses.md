@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Jogo tabuada online wordwall Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Jogo tabuada online wordwall Depois de Poucos Meses?"
 pubDate: "2026-12-29"
-heroImage: "/images/por-que-tanta-gente-troca-de-jogo-tabuada-online-wordwall-depois-de-poucos-meses.jpg"
+heroImage: "https://images.pexels.com/photos/30917893/pexels-photo-30917893.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "wordwall"

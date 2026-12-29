@@ -2,7 +2,7 @@
 title: "Testei Jogo de tabuada online por 30 Dias: O Que Realmente Importa"
 description: "Testei Jogo de tabuada online por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-29"
-heroImage: "/images/testei-jogo-de-tabuada-online-por-30-dias-o-que-realmente-importa.jpg"
+heroImage: "https://images.pexels.com/photos/38862873/pexels-photo-38862873.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "aprendizado matemático"

@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Jogo de matematica tabuada online por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Jogo de matematica tabuada online por Muito Mais Tempo"
 pubDate: "2026-12-29"
-heroImage: "/images/dicas-praticas-para-aproveitar-jogo-de-matematica-tabuada-online-por-muito-mais-.jpg"
+heroImage: "https://images.pexels.com/photos/5412109/pexels-photo-5412109.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos infantis"

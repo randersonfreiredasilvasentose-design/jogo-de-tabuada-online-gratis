@@ -2,7 +2,7 @@
 title: "Manutenção de Jogo de tabuada de multiplicação online: Cuidados Simples Que Evitam Prejuízo"
 description: "Descubra como manter um jogo online de tabuada em perfeitas condições e evite problemas comuns. Aprenda a escolher o melhor recurso para seus estudos ou ensino."
 pubDate: "2026-12-29"
-heroImage: "/images/manutencao-de-jogo-de-tabuada-de-multiplicacao-online-cuidados-simples-que-evita.jpg"
+heroImage: "https://images.pexels.com/photos/6958475/pexels-photo-6958475.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogo de matemática"

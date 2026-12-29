@@ -2,7 +2,7 @@
 title: "Qual Marca de Jogo online tabuada do 2 Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Jogo online tabuada do 2 Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-29"
-heroImage: "/images/qual-marca-de-jogo-online-tabuada-do-2-tem-melhor-assistencia-e-garantia.jpg"
+heroImage: "https://images.pexels.com/photos/3959575/pexels-photo-3959575.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada 2"
   - "jogos educação matemática"

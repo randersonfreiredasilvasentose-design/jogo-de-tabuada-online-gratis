@@ -2,7 +2,7 @@
 title: "Os 7 Melhores Modelos de Jogo tabuada online wordwall com Ótimo Custo-Benefício"
 description: "Os 7 Melhores Modelos de Jogo tabuada online wordwall com Ótimo Custo-Benefício"
 pubDate: "2026-12-29"
-heroImage: "/images/os-7-melhores-modelos-de-jogo-tabuada-online-wordwall-com-otimo-custo-beneficio.jpg"
+heroImage: "https://images.pexels.com/photos/18524143/pexels-photo-18524143.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "Wordwall"

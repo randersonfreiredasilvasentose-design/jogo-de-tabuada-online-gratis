@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Jogo online tabuada do 3 para Quem Tem Pressa"
 description: "Manual Descomplicado de Jogo online tabuada do 3 para Quem Tem Pressa"
 pubDate: "2026-12-29"
-heroImage: "/images/manual-descomplicado-de-jogo-online-tabuada-do-3-para-quem-tem-pressa.jpg"
+heroImage: "https://images.pexels.com/photos/27601763/pexels-photo-27601763.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada3"
   - "matematicaensino"

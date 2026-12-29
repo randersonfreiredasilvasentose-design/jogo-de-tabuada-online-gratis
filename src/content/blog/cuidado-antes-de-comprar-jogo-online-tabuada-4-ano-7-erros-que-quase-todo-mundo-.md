@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Jogo online tabuada 4 ano: 7 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Jogo online tabuada 4 ano: 7 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-29"
-heroImage: "/images/cuidado-antes-de-comprar-jogo-online-tabuada-4-ano-7-erros-que-quase-todo-mundo-.jpg"
+heroImage: "https://images.pexels.com/photos/41691675/pexels-photo-41691675.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino fundamental"
   - "matemática para crianças"

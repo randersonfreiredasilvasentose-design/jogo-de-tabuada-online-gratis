@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Jogo da tabuada online 5 ano: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Jogo da tabuada online 5 ano: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-29"
-heroImage: "/images/guia-definitivo-de-jogo-da-tabuada-online-5-ano-o-que-ninguem-te-conta-antes-da-.jpg"
+heroImage: "https://images.pexels.com/photos/6623833/pexels-photo-6623833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online 5 ano"
   - "aprendizado matematica divertido crianças"

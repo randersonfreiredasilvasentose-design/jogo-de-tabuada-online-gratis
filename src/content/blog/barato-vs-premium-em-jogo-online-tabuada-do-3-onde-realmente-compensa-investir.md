@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Jogo online tabuada do 3: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Jogo online tabuada do 3: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-29"
-heroImage: "/images/barato-vs-premium-em-jogo-online-tabuada-do-3-onde-realmente-compensa-investir.jpg"
+heroImage: "https://images.pexels.com/photos/35447980/pexels-photo-35447980.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "matemática infantil"
   - "jogos pedagógicos online"

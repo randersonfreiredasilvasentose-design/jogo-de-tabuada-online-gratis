@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Jogo da tabuada online 5 ano em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Jogo da tabuada online 5 ano em 2026? Análise Sincera"
 pubDate: "2026-12-29"
-heroImage: "/images/vale-a-pena-comprar-jogo-da-tabuada-online-5-ano-em-2026-analise-sincera.jpg"
+heroImage: "https://images.pexels.com/photos/4004174/pexels-photo-4004174.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "matemática para crianças"

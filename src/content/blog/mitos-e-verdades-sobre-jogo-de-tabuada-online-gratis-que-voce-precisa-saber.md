@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Jogo de tabuada online grátis que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Jogo de tabuada online grátis que Você Precisa Saber"
 pubDate: "2026-12-29"
-heroImage: "/images/mitos-e-verdades-sobre-jogo-de-tabuada-online-gratis-que-voce-precisa-saber.jpg"
+heroImage: "https://images.pexels.com/photos/5412230/pexels-photo-5412230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo de tabuada"
   - "aprendizagem matemática online"

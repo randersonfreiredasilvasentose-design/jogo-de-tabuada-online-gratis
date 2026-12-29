@@ -2,7 +2,7 @@
 title: "Prós e Contras de Jogo online tabuada do 2: A Verdade Sem Enrolação"
 description: "Prós e Contras de Jogo online tabuada do 2: A Verdade Sem Enrolação"
 pubDate: "2026-12-29"
-heroImage: "/images/pros-e-contras-de-jogo-online-tabuada-do-2-a-verdade-sem-enrolacao.jpg"
+heroImage: "https://images.pexels.com/photos/5412110/pexels-photo-5412110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo online tabuada do 2"
   - "educação matemática para crianças"

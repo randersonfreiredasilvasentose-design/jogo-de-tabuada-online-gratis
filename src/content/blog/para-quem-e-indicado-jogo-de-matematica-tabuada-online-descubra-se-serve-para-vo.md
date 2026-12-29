@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Jogo de matematica tabuada online? Descubra se Serve para Você"
 description: "Para Quem É Indicado Jogo de matematica tabuada online? Descubra se Serve para Você"
 pubDate: "2026-12-29"
-heroImage: "/images/para-quem-e-indicado-jogo-de-matematica-tabuada-online-descubra-se-serve-para-vo.jpg"
+heroImage: "https://images.pexels.com/photos/5412230/pexels-photo-5412230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "matematica"
   - "ensino infantil"

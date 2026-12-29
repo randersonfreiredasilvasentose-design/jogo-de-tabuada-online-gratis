@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Jogo online tabuada do dino Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Jogo online tabuada do dino Bom e Barato Existe?"
 pubDate: "2026-12-29"
-heroImage: "/images/guia-rapido-de-compra-jogo-online-tabuada-do-dino-bom-e-barato-existe.jpg"
+heroImage: "https://images.pexels.com/photos/8014594/pexels-photo-8014594.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada do dino bom e barato"
   - "jogo online educativo matemática crianças"

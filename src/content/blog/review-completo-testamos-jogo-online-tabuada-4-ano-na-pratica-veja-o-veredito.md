@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Jogo online tabuada 4 ano na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Jogo online tabuada 4 ano na Prática — Veja o Veredito"
 pubDate: "2026-12-29"
-heroImage: "/images/review-completo-testamos-jogo-online-tabuada-4-ano-na-pratica-veja-o-veredito.jpg"
+heroImage: "https://images.pexels.com/photos/6077189/pexels-photo-6077189.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo online tabuada"
   - "educação matemática"
