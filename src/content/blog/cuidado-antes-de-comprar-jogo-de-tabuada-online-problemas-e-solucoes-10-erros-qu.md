@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Jogo de tabuada online problemas e soluções: 10 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Jogo de tabuada online problemas e soluções: 10 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-29"
-heroImage: "/images/cuidado-antes-de-comprar-jogo-de-tabuada-online-problemas-e-solucoes-10-erros-qu.jpg"
+heroImage: "https://images.pexels.com/photos/7195439/pexels-photo-7195439.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "educação matemática crianças"

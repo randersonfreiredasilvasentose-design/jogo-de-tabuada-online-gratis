@@ -2,7 +2,7 @@
 title: "Julgando o Jogo de tabuada online comparativos: qual método de pontuação é mais eficiente?"
 description: "Julgando o Jogo de tabuada online comparativos: qual método de pontuação é mais eficiente?"
 pubDate: "2026-12-29"
-heroImage: "/images/julgando-o-jogo-de-tabuada-online-comparativos-qual-metodo-de-pontuacao-e-mais-e.jpg"
+heroImage: "https://images.pexels.com/photos/5412108/pexels-photo-5412108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "jogos educativos"

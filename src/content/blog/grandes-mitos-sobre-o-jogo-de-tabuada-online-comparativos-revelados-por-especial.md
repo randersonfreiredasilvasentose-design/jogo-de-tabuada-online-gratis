@@ -2,7 +2,7 @@
 title: "Grandes mitos sobre o Jogo de tabuada online comparativos revelados por especialistas em infoprodutos."
 description: "Grandes mitos sobre o Jogo de tabuada online comparativos revelados por especialistas em infoprodutos."
 pubDate: "2026-12-29"
-heroImage: "/images/grandes-mitos-sobre-o-jogo-de-tabuada-online-comparativos-revelados-por-especial.jpg"
+heroImage: "https://images.pexels.com/photos/38257450/pexels-photo-38257450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogos educativos"
   - "matemática infantil"

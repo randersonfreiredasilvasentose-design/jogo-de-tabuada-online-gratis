@@ -2,7 +2,7 @@
 title: "Como auditar um Jogo de tabuada online comparativos antes de investir na versão paga."
 description: "Como auditar um Jogo de tabuada online comparativos antes de investir na versão paga."
 pubDate: "2026-12-29"
-heroImage: "/images/como-auditar-um-jogo-de-tabuada-online-comparativos-antes-de-investir-na-versao-.jpg"
+heroImage: "https://images.pexels.com/photos/6863180/pexels-photo-6863180.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogo educativo"

@@ -2,7 +2,7 @@
 title: "Finalmente, o Jogo de tabuada online comparativos definitivo para testar a agilidade mental."
 description: "Finalmente, o Jogo de tabuada online comparativos definitivo para testar a agilidade mental."
 pubDate: "2026-12-29"
-heroImage: "/images/finalmente-o-jogo-de-tabuada-online-comparativos-definitivo-para-testar-a-agilid.jpg"
+heroImage: "https://images.pexels.com/photos/39535867/pexels-photo-39535867.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo de tabuada online"
   - "jogos educativos para crianças"

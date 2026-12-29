@@ -2,7 +2,7 @@
 title: "Metodologias por trás de cada Jogo de tabuada online comparativos no mercado atual."
 description: "Metodologias por trás de cada Jogo de tabuada online comparativos no mercado atual."
 pubDate: "2026-12-29"
-heroImage: "/images/metodologias-por-tras-de-cada-jogo-de-tabuada-online-comparativos-no-mercado-atu.jpg"
+heroImage: "https://images.pexels.com/photos/5412108/pexels-photo-5412108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação online"
   - "jogos educativos"

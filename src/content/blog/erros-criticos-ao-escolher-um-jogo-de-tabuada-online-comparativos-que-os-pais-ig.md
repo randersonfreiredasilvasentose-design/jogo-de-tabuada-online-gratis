@@ -2,7 +2,7 @@
 title: "Erros críticos ao escolher um Jogo de tabuada online comparativos que os pais ignoram."
 description: "Erros críticos ao escolher um Jogo de tabuada online comparativos que os pais ignoram."
 pubDate: "2026-12-29"
-heroImage: "/images/erros-criticos-ao-escolher-um-jogo-de-tabuada-online-comparativos-que-os-pais-ig.jpg"
+heroImage: "https://images.pexels.com/photos/7047304/pexels-photo-7047304.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "tabuada online"

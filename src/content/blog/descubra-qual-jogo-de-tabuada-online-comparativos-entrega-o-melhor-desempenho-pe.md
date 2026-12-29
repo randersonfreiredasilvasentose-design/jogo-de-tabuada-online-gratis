@@ -2,7 +2,7 @@
 title: "Descubra qual Jogo de tabuada online comparativos entrega o melhor desempenho pedagógico."
 description: "Descubra qual Jogo de tabuada online comparativos entrega o melhor desempenho pedagógico."
 pubDate: "2026-12-29"
-heroImage: "/images/descubra-qual-jogo-de-tabuada-online-comparativos-entrega-o-melhor-desempenho-pe.jpg"
+heroImage: "https://images.pexels.com/photos/6951903/pexels-photo-6951903.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "matemática infantil"
   - "jogos de tabuada online"

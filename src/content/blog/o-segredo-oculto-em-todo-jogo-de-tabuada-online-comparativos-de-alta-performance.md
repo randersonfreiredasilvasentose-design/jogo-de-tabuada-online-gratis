@@ -2,7 +2,7 @@
 title: "O segredo oculto em todo Jogo de tabuada online comparativos de alta performance."
 description: "O segredo oculto em todo Jogo de tabuada online comparativos de alta performance."
 pubDate: "2026-12-29"
-heroImage: "/images/o-segredo-oculto-em-todo-jogo-de-tabuada-online-comparativos-de-alta-performance.jpg"
+heroImage: "https://images.pexels.com/photos/5412110/pexels-photo-5412110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos matemáticos"

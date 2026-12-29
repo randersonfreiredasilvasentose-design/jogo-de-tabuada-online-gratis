@@ -2,7 +2,7 @@
 title: "Investigando o melhor Jogo de tabuada online comparativos para salas de aula modernas."
 description: "Investigando o melhor Jogo de tabuada online comparativos para salas de aula modernas."
 pubDate: "2026-12-29"
-heroImage: "/images/investigando-o-melhor-jogo-de-tabuada-online-comparativos-para-salas-de-aula-mod.jpg"
+heroImage: "https://images.pexels.com/photos/4144694/pexels-photo-4144694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino online"
   - "matemática infantil"

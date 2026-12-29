@@ -2,7 +2,7 @@
 title: "Será que o seu filho precisa mesmo deste Jogo de tabuada online comparativos? Análise comparativa."
 description: "Será que o seu filho precisa mesmo deste Jogo de tabuada online comparativos? Análise comparativa."
 pubDate: "2026-12-29"
-heroImage: "/images/sera-que-o-seu-filho-precisa-mesmo-deste-jogo-de-tabuada-online-comparativos-ana.jpg"
+heroImage: "https://images.pexels.com/photos/5412108/pexels-photo-5412108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "matemática"
   - "tabuada online"

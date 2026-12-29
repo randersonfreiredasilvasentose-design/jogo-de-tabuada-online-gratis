@@ -2,7 +2,7 @@
 title: "Nossa experiência testando o Jogo de tabuada online comparativos lado a lado."
 description: "Nossa experiência testando o Jogo de tabuada online comparativos lado a lado."
 pubDate: "2026-12-29"
-heroImage: "/images/nossa-experiencia-testando-o-jogo-de-tabuada-online-comparativos-lado-a-lado.jpg"
+heroImage: "https://images.pexels.com/photos/10355568/pexels-photo-10355568.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "aprender matematica crianças"

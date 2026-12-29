@@ -2,7 +2,7 @@
 title: "Um panorama exclusivo sobre o Jogo de tabuada online comparativos e suas ferramentas de gamificação."
 description: "Um panorama exclusivo sobre o Jogo de tabuada online comparativos e suas ferramentas de gamificação."
 pubDate: "2026-12-29"
-heroImage: "/images/um-panorama-exclusivo-sobre-o-jogo-de-tabuada-online-comparativos-e-suas-ferrame.jpg"
+heroImage: "https://images.pexels.com/photos/1298601/pexels-photo-1298601.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos"

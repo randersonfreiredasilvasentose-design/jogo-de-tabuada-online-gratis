@@ -2,7 +2,7 @@
 title: "Testamos a fundo o Jogo de tabuada online comparativos para descobrir o campeão de engajamento."
 description: "Testamos a fundo o Jogo de tabuada online comparativos para descobrir o campeão de engajamento."
 pubDate: "2026-12-29"
-heroImage: "/images/testamos-a-fundo-o-jogo-de-tabuada-online-comparativos-para-descobrir-o-campeao-.jpg"
+heroImage: "https://images.pexels.com/photos/5412230/pexels-photo-5412230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogos online tabuada"
   - "aprendizagem matemática crianças"

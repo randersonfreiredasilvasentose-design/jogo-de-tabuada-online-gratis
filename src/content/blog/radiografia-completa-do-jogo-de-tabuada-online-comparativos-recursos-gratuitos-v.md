@@ -2,7 +2,7 @@
 title: "Radiografia completa do Jogo de tabuada online comparativos: recursos gratuitos vs premium."
 description: "Radiografia completa do Jogo de tabuada online comparativos: recursos gratuitos vs premium."
 pubDate: "2026-12-29"
-heroImage: "/images/radiografia-completa-do-jogo-de-tabuada-online-comparativos-recursos-gratuitos-v.jpg"
+heroImage: "https://images.pexels.com/photos/6202734/pexels-photo-6202734.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos matemática crianças"

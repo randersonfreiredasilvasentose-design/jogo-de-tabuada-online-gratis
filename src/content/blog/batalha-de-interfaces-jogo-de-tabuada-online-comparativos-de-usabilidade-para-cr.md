@@ -2,7 +2,7 @@
 title: "Batalha de interfaces: Jogo de tabuada online comparativos de usabilidade para crianças."
 description: "Batalha de interfaces: Jogo de tabuada online comparativos de usabilidade para crianças."
 pubDate: "2026-12-29"
-heroImage: "/images/batalha-de-interfaces-jogo-de-tabuada-online-comparativos-de-usabilidade-para-cr.jpg"
+heroImage: "https://images.pexels.com/photos/7047684/pexels-photo-7047684.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogos online de tabuada"
   - "educação infantil"

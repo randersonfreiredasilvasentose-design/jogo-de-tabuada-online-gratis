@@ -2,7 +2,7 @@
 title: "Análise técnica do Jogo de tabuada online comparativos entre as principais plataformas educacionais."
 description: "Análise técnica do Jogo de tabuada online comparativos entre as principais plataformas educacionais."
 pubDate: "2026-12-29"
-heroImage: "/images/analise-tecnica-do-jogo-de-tabuada-online-comparativos-entre-as-principais-plata.jpg"
+heroImage: "https://images.pexels.com/photos/267367/pexels-photo-267367.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação"
   - "matemática"
