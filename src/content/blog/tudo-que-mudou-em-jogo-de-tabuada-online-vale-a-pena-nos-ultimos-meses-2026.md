@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Jogo de tabuada online vale a pena Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Jogo de tabuada online vale a pena Nos Últimos Meses [2026]"
 pubDate: "2026-12-29"
-heroImage: "/images/tudo-que-mudou-em-jogo-de-tabuada-online-vale-a-pena-nos-ultimos-meses-2026.jpg"
+heroImage: "https://images.pexels.com/photos/9072322/pexels-photo-9072322.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "matemática infantil"

@@ -2,7 +2,7 @@
 title: "Jogo de tabuada online melhores marcas: O que os especialistas não te contam sobre essas plataformas"
 description: "Jogo de tabuada online melhores marcas: O que os especialistas não te contam sobre essas plataformas"
 pubDate: "2026-12-29"
-heroImage: "/images/jogo-de-tabuada-online-melhores-marcas-o-que-os-especialistas-nao-te-contam-sobr.jpg"
+heroImage: "https://images.pexels.com/photos/6623833/pexels-photo-6623833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação"
   - "matemática"

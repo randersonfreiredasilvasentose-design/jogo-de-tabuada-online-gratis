@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Jogo de tabuada online vale a pena Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Jogo de tabuada online vale a pena Comum de um Profissional"
 pubDate: "2026-12-29"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-jogo-de-tabuada-online-vale-a-pena-comum-d.jpg"
+heroImage: "https://images.pexels.com/photos/34933330/pexels-photo-34933330.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogos online"
   - "tabuada"

@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Jogo de tabuada online vale a pena: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Jogo de tabuada online vale a pena: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-29"
-heroImage: "/images/guia-definitivo-de-jogo-de-tabuada-online-vale-a-pena-o-que-ninguem-te-conta-ant.jpg"
+heroImage: "https://images.pexels.com/photos/14756890/pexels-photo-14756890.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação online"
   - "tabuada"

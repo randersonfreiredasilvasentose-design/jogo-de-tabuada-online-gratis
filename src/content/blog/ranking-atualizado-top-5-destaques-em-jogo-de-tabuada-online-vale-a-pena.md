@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 5 Destaques em Jogo de tabuada online vale a pena"
 description: "Encontre os cinco melhores jogos de tabuada online e descubra como eles podem tornar o estudo matemático mais divertido e eficaz para as crianças."
 pubDate: "2026-12-29"
-heroImage: "/images/ranking-atualizado-top-5-destaques-em-jogo-de-tabuada-online-vale-a-pena.jpg"
+heroImage: "https://images.pexels.com/photos/14463851/pexels-photo-14463851.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo"
   - "tabuada"

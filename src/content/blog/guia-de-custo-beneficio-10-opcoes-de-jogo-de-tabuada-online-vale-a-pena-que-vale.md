@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 10 Opções de Jogo de tabuada online vale a pena Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 10 Opções de Jogo de tabuada online vale a pena Que Valem Cada Centavo"
 pubDate: "2026-12-29"
-heroImage: "/images/guia-de-custo-beneficio-10-opcoes-de-jogo-de-tabuada-online-vale-a-pena-que-vale.jpg"
+heroImage: "https://images.pexels.com/photos/5412108/pexels-photo-5412108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem matemática"
   - "tabuadas online"

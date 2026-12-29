@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Jogo de tabuada online vale a pena Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Jogo de tabuada online vale a pena Entrega Mais pelo Preço?"
 pubDate: "2026-12-29"
-heroImage: "/images/comparativo-real-qual-jogo-de-tabuada-online-vale-a-pena-entrega-mais-pelo-preco.jpg"
+heroImage: "https://images.pexels.com/photos/5412230/pexels-photo-5412230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "comparativo"
   - "real"

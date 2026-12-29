@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Jogo de tabuada online vale a pena Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Jogo de tabuada online vale a pena Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-29"
-heroImage: "/images/como-economizar-na-compra-de-jogo-de-tabuada-online-vale-a-pena-sem-abrir-mao-da.jpg"
+heroImage: "https://images.pexels.com/photos/7118209/pexels-photo-7118209.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "economizar dinheiro"

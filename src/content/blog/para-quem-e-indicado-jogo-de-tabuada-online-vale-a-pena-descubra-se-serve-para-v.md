@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Jogo de tabuada online vale a pena? Descubra se Serve para Você"
 description: "Para Quem É Indicado Jogo de tabuada online vale a pena? Descubra se Serve para Você"
 pubDate: "2026-12-29"
-heroImage: "/images/para-quem-e-indicado-jogo-de-tabuada-online-vale-a-pena-descubra-se-serve-para-v.jpg"
+heroImage: "https://images.pexels.com/photos/776654/pexels-photo-776654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos matemáticos para crianças"

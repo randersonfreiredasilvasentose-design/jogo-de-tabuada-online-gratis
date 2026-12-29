@@ -2,7 +2,7 @@
 title: "Por que o Jogo de tabuada online melhores marcas está revolucionando o aprendizado infantil este ano"
 description: "Por que o Jogo de tabuada online melhores marcas está revolucionando o aprendizado infantil este ano"
 pubDate: "2026-12-29"
-heroImage: "/images/por-que-o-jogo-de-tabuada-online-melhores-marcas-esta-revolucionando-o-aprendiza.jpg"
+heroImage: "https://images.pexels.com/photos/9037310/pexels-photo-9037310.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada"
   - "matemática infantil"

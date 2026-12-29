@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Jogo de tabuada online vale a pena Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Jogo de tabuada online vale a pena Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-29"
-heroImage: "/images/pequenos-detalhes-em-jogo-de-tabuada-online-vale-a-pena-que-fazem-toda-a-diferen.jpg"
+heroImage: "https://images.pexels.com/photos/10223868/pexels-photo-10223868.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos de matematica infantil"

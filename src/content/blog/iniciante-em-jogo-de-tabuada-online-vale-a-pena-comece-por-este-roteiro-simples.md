@@ -2,7 +2,7 @@
 title: "Iniciante em Jogo de tabuada online vale a pena? Comece por Este Roteiro Simples"
 description: "Iniciante em Jogo de tabuada online vale a pena? Comece por Este Roteiro Simples"
 pubDate: "2026-12-29"
-heroImage: "/images/iniciante-em-jogo-de-tabuada-online-vale-a-pena-comece-por-este-roteiro-simples.jpg"
+heroImage: "https://images.pexels.com/photos/6623833/pexels-photo-6623833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem matemática"
   - "tabuada online"

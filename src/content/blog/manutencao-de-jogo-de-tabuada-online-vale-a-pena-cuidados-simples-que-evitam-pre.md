@@ -2,7 +2,7 @@
 title: "Manutenção de Jogo de tabuada online vale a pena: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Jogo de tabuada online vale a pena: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-29"
-heroImage: "/images/manutencao-de-jogo-de-tabuada-online-vale-a-pena-cuidados-simples-que-evitam-pre.jpg"
+heroImage: "https://images.pexels.com/photos/40973227/pexels-photo-40973227.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "educação matemática"

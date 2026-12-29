@@ -2,7 +2,7 @@
 title: "Tendências de Jogo de tabuada online vale a pena em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Jogo de tabuada online vale a pena em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-29"
-heroImage: "/images/tendencias-de-jogo-de-tabuada-online-vale-a-pena-em-2026-o-que-mudou-nos-novos-m.jpg"
+heroImage: "https://images.pexels.com/photos/27219390/pexels-photo-27219390.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos"

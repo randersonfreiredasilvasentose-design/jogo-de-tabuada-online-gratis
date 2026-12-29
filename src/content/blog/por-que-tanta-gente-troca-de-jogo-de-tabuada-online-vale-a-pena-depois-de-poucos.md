@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Jogo de tabuada online vale a pena Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Jogo de tabuada online vale a pena Depois de Poucos Meses?"
 pubDate: "2026-12-29"
-heroImage: "/images/por-que-tanta-gente-troca-de-jogo-de-tabuada-online-vale-a-pena-depois-de-poucos.jpg"
+heroImage: "https://images.pexels.com/photos/9072241/pexels-photo-9072241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "jogos educativos online"

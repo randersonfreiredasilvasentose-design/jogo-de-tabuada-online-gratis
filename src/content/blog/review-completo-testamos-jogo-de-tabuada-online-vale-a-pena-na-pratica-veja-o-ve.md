@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Jogo de tabuada online vale a pena na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Jogo de tabuada online vale a pena na Prática — Veja o Veredito"
 pubDate: "2026-12-29"
-heroImage: "/images/review-completo-testamos-jogo-de-tabuada-online-vale-a-pena-na-pratica-veja-o-ve.jpg"
+heroImage: "https://images.pexels.com/photos/6077189/pexels-photo-6077189.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "matemática infantil"
