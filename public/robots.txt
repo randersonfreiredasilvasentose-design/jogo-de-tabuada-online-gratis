@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jogo-de-tabuada-online-gratis.pages.dev/sitemap-index.xml
