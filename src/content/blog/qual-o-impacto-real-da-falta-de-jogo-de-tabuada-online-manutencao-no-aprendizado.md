@@ -2,7 +2,7 @@
 title: "Qual o impacto real da falta de jogo de tabuada online manutenção no aprendizado?"
 description: "Qual o impacto real da falta de jogo de tabuada online manutenção no aprendizado?"
 pubDate: "2026-12-29"
-heroImage: "/images/qual-o-impacto-real-da-falta-de-jogo-de-tabuada-online-manutencao-no-aprendizado.jpg"
+heroImage: "https://images.pexels.com/photos/7943979/pexels-photo-7943979.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos"

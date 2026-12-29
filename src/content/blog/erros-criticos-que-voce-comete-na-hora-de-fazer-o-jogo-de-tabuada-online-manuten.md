@@ -2,7 +2,7 @@
 title: "Erros críticos que você comete na hora de fazer o jogo de tabuada online manutenção"
 description: "Erros críticos que você comete na hora de fazer o jogo de tabuada online manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/erros-criticos-que-voce-comete-na-hora-de-fazer-o-jogo-de-tabuada-online-manuten.jpg"
+heroImage: "https://images.pexels.com/photos/5412110/pexels-photo-5412110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo"
   - "matemática"

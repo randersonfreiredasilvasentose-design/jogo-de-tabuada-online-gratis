@@ -2,7 +2,7 @@
 title: "Sete dicas infalíveis para acelerar o carregamento do jogo de tabuada online manutenção"
 description: "Sete dicas infalíveis para acelerar o carregamento do jogo de tabuada online manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/sete-dicas-infaliveis-para-acelerar-o-carregamento-do-jogo-de-tabuada-online-man.jpg"
+heroImage: "https://images.pexels.com/photos/7915286/pexels-photo-7915286.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos"

@@ -2,7 +2,7 @@
 title: "Como recuperar dados corrompidos no seu jogo de tabuada online manutenção favorito"
 description: "Como recuperar dados corrompidos no seu jogo de tabuada online manutenção favorito"
 pubDate: "2026-12-29"
-heroImage: "/images/como-recuperar-dados-corrompidos-no-seu-jogo-de-tabuada-online-manutencao-favori.jpg"
+heroImage: "https://images.pexels.com/photos/8720619/pexels-photo-8720619.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "recuperação de dados"
   - "jogos online"

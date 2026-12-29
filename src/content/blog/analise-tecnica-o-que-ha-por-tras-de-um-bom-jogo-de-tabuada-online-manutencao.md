@@ -2,7 +2,7 @@
 title: "Análise técnica: o que há por trás de um bom jogo de tabuada online manutenção"
 description: "Análise técnica: o que há por trás de um bom jogo de tabuada online manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/analise-tecnica-o-que-ha-por-tras-de-um-bom-jogo-de-tabuada-online-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/37492293/pexels-photo-37492293.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada"
   - "app matemática kids"

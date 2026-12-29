@@ -2,7 +2,7 @@
 title: "Desvendando os custos ocultos de negligenciar o jogo de tabuada online manutenção"
 description: "Desvendando os custos ocultos de negligenciar o jogo de tabuada online manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/desvendando-os-custos-ocultos-de-negligenciar-o-jogo-de-tabuada-online-manutenca.jpg"
+heroImage: "https://images.pexels.com/photos/7111619/pexels-photo-7111619.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção de jogos educativos"
   - "custo oculto"

@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: as melhores plataformas de jogo de tabuada online manutenção em 2024"
 description: "Comparativo definitivo: as melhores plataformas de jogo de tabuada online manutenção em 2024"
 pubDate: "2026-12-29"
-heroImage: "/images/comparativo-definitivo-as-melhores-plataformas-de-jogo-de-tabuada-online-manuten.jpg"
+heroImage: "https://images.pexels.com/photos/20716644/pexels-photo-20716644.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "plataforma educacional matemática"

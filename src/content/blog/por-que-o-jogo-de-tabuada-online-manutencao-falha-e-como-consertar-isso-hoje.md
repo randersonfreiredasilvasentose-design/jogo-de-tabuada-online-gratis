@@ -2,7 +2,7 @@
 title: "Por que o jogo de tabuada online manutenção falha e como consertar isso hoje"
 description: "Por que o jogo de tabuada online manutenção falha e como consertar isso hoje"
 pubDate: "2026-12-29"
-heroImage: "/images/por-que-o-jogo-de-tabuada-online-manutencao-falha-e-como-consertar-isso-hoje.jpg"
+heroImage: "https://images.pexels.com/photos/41561610/pexels-photo-41561610.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada"
   - "jogo educativo"

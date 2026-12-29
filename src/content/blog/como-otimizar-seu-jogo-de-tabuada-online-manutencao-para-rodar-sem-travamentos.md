@@ -2,7 +2,7 @@
 title: "Como otimizar seu jogo de tabuada online manutenção para rodar sem travamentos"
 description: "Como otimizar seu jogo de tabuada online manutenção para rodar sem travamentos"
 pubDate: "2026-12-29"
-heroImage: "/images/como-otimizar-seu-jogo-de-tabuada-online-manutencao-para-rodar-sem-travamentos.jpg"
+heroImage: "https://images.pexels.com/photos/6958472/pexels-photo-6958472.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "otimizar"

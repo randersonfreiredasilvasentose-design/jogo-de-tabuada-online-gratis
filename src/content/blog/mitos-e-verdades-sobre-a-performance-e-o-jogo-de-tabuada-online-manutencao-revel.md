@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre a performance e o jogo de tabuada online manutenção revelados"
 description: "Mitos e verdades sobre a performance e o jogo de tabuada online manutenção revelados"
 pubDate: "2026-12-29"
-heroImage: "/images/mitos-e-verdades-sobre-a-performance-e-o-jogo-de-tabuada-online-manutencao-revel.jpg"
+heroImage: "https://images.pexels.com/photos/8478202/pexels-photo-8478202.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada"
   - "aprendizado matematica"

@@ -2,7 +2,7 @@
 title: "Checklist matador para auditoria e jogo de tabuada online manutenção sem falhas"
 description: "Checklist matador para auditoria e jogo de tabuada online manutenção sem falhas"
 pubDate: "2026-12-29"
-heroImage: "/images/checklist-matador-para-auditoria-e-jogo-de-tabuada-online-manutencao-sem-falhas.jpg"
+heroImage: "https://images.pexels.com/photos/33349191/pexels-photo-33349191.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "auditoria digital"

@@ -2,7 +2,7 @@
 title: "Tudo o que os especialistas não te contam sobre o jogo de tabuada online manutenção"
 description: "Tudo o que os especialistas não te contam sobre o jogo de tabuada online manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/tudo-o-que-os-especialistas-nao-te-contam-sobre-o-jogo-de-tabuada-online-manuten.jpg"
+heroImage: "https://images.pexels.com/photos/6623833/pexels-photo-6623833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação"
   - "matemática"

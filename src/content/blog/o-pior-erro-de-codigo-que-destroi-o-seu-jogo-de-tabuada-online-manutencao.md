@@ -2,7 +2,7 @@
 title: "O pior erro de código que destrói o seu jogo de tabuada online manutenção"
 description: "O pior erro de código que destrói o seu jogo de tabuada online manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/o-pior-erro-de-codigo-que-destroi-o-seu-jogo-de-tabuada-online-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/5125366/pexels-photo-5125366.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "desenvolvimento web"

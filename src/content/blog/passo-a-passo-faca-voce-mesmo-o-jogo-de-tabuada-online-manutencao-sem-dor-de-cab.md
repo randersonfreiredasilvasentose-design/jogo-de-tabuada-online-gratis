@@ -2,7 +2,7 @@
 title: "Passo a passo: faça você mesmo o jogo de tabuada online manutenção sem dor de cabeça"
 description: "Passo a passo: faça você mesmo o jogo de tabuada online manutenção sem dor de cabeça"
 pubDate: "2026-12-29"
-heroImage: "/images/passo-a-passo-faca-voce-mesmo-o-jogo-de-tabuada-online-manutencao-sem-dor-de-cab.jpg"
+heroImage: "https://images.pexels.com/photos/5412110/pexels-photo-5412110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogos online"
   - "tabuada"

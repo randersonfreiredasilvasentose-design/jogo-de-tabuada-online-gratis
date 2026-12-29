@@ -2,7 +2,7 @@
 title: "Será que vale a pena investir tempo no jogo de tabuada online manutenção preventivo?"
 description: "Será que vale a pena investir tempo no jogo de tabuada online manutenção preventivo?"
 pubDate: "2026-12-29"
-heroImage: "/images/sera-que-vale-a-pena-investir-tempo-no-jogo-de-tabuada-online-manutencao-prevent.jpg"
+heroImage: "https://images.pexels.com/photos/6598717/pexels-photo-6598717.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogo de tabuada"

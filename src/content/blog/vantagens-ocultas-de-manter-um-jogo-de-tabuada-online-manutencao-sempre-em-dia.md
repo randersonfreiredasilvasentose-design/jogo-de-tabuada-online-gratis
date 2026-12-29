@@ -2,7 +2,7 @@
 title: "Vantagens ocultas de manter um jogo de tabuada online manutenção sempre em dia"
 description: "Vantagens ocultas de manter um jogo de tabuada online manutenção sempre em dia"
 pubDate: "2026-12-29"
-heroImage: "/images/vantagens-ocultas-de-manter-um-jogo-de-tabuada-online-manutencao-sempre-em-dia.jpg"
+heroImage: "https://images.pexels.com/photos/5412101/pexels-photo-5412101.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "aprendizado matemático"

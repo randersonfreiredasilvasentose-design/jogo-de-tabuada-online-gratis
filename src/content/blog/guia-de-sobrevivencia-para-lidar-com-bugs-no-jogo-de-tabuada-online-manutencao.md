@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência para lidar com bugs no jogo de tabuada online manutenção"
 description: "Guia de sobrevivência para lidar com bugs no jogo de tabuada online manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/guia-de-sobrevivencia-para-lidar-com-bugs-no-jogo-de-tabuada-online-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/6333908/pexels-photo-6333908.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "matemática"
   - "educação"

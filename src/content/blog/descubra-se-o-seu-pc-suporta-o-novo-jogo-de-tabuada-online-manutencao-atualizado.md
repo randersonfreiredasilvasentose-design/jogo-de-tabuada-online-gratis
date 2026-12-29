@@ -2,7 +2,7 @@
 title: "Descubra se o seu pc suporta o novo jogo de tabuada online manutenção atualizado"
 description: "Descubra se o seu pc suporta o novo jogo de tabuada online manutenção atualizado"
 pubDate: "2026-12-29"
-heroImage: "/images/descubra-se-o-seu-pc-suporta-o-novo-jogo-de-tabuada-online-manutencao-atualizado.jpg"
+heroImage: "https://images.pexels.com/photos/211122/pexels-photo-211122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "pc-gaming"
   - "hardware-pc"

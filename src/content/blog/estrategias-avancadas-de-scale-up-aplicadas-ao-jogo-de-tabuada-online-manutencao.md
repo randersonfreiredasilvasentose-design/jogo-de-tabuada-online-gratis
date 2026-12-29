@@ -2,7 +2,7 @@
 title: "Estratégias avançadas de scale up aplicadas ao jogo de tabuada online manutenção"
 description: "Estratégias avançadas de scale up aplicadas ao jogo de tabuada online manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/estrategias-avancadas-de-scale-up-aplicadas-ao-jogo-de-tabuada-online-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/18524143/pexels-photo-18524143.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação online"
   - "tabuada"
