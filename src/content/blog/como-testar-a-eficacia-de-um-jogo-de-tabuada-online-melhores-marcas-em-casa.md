@@ -2,7 +2,7 @@
 title: "Como testar a eficácia de um Jogo de tabuada online melhores marcas em casa"
 description: "Como testar a eficácia de um Jogo de tabuada online melhores marcas em casa"
 pubDate: "2026-12-29"
-heroImage: "/images/como-testar-a-eficacia-de-um-jogo-de-tabuada-online-melhores-marcas-em-casa.jpg"
+heroImage: "https://images.pexels.com/photos/16443132/pexels-photo-16443132.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo de tabuada online"
   - "educação infantil"

@@ -2,7 +2,7 @@
 title: "Checklist imperdível antes de assinar qualquer Jogo de tabuada online melhores marcas"
 description: "Checklist imperdível antes de assinar qualquer Jogo de tabuada online melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/checklist-imperdivel-antes-de-assinar-qualquer-jogo-de-tabuada-online-melhores-m.jpg"
+heroImage: "https://images.pexels.com/photos/6623833/pexels-photo-6623833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "jogos educativos"

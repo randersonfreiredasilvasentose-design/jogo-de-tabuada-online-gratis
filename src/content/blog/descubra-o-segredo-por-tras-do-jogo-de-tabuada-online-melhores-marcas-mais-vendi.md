@@ -2,7 +2,7 @@
 title: "Descubra o segredo por trás do Jogo de tabuada online melhores marcas mais vendido"
 description: "Descubra o segredo por trás do Jogo de tabuada online melhores marcas mais vendido"
 pubDate: "2026-12-29"
-heroImage: "/images/descubra-o-segredo-por-tras-do-jogo-de-tabuada-online-melhores-marcas-mais-vendi.jpg"
+heroImage: "https://images.pexels.com/photos/8088226/pexels-photo-8088226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogo educativo para matemática"

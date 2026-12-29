@@ -2,7 +2,7 @@
 title: "Investigação exclusiva sobre o Jogo de tabuada online melhores marcas e sua reputação"
 description: "Investigação exclusiva sobre o Jogo de tabuada online melhores marcas e sua reputação"
 pubDate: "2026-12-29"
-heroImage: "/images/investigacao-exclusiva-sobre-o-jogo-de-tabuada-online-melhores-marcas-e-sua-repu.jpg"
+heroImage: "https://images.pexels.com/photos/27274783/pexels-photo-27274783.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogos educativos para crianças"
   - "aprendizagem interativa"

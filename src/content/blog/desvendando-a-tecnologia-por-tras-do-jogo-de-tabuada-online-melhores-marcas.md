@@ -2,7 +2,7 @@
 title: "Desvendando a tecnologia por trás do Jogo de tabuada online melhores marcas"
 description: "Desvendando a tecnologia por trás do Jogo de tabuada online melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/desvendando-a-tecnologia-por-tras-do-jogo-de-tabuada-online-melhores-marcas.jpg"
+heroImage: "https://images.pexels.com/photos/30831926/pexels-photo-30831926.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação matemática"
   - "jogos interativos"

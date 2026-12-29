@@ -2,7 +2,7 @@
 title: "Erros críticos que você comete ao escolher um Jogo de tabuada online melhores marcas"
 description: "Erros críticos que você comete ao escolher um Jogo de tabuada online melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/erros-criticos-que-voce-comete-ao-escolher-um-jogo-de-tabuada-online-melhores-ma.jpg"
+heroImage: "https://images.pexels.com/photos/139392/checkmate-chess-resignation-conflict-139392.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos crianças"

@@ -2,7 +2,7 @@
 title: "Será que vale a pena investir em Jogo de tabuada online melhores marcas? Nós testamos!"
 description: "Será que vale a pena investir em Jogo de tabuada online melhores marcas? Nós testamos!"
 pubDate: "2026-12-29"
-heroImage: "/images/sera-que-vale-a-pena-investir-em-jogo-de-tabuada-online-melhores-marcas-nos-test.jpg"
+heroImage: "https://images.pexels.com/photos/6624378/pexels-photo-6624378.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos"

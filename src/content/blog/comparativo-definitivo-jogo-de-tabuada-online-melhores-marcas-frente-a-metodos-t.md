@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: Jogo de tabuada online melhores marcas frente a métodos tradicionais"
 description: "Comparativo definitivo: Jogo de tabuada online melhores marcas frente a métodos tradicionais"
 pubDate: "2026-12-29"
-heroImage: "/images/comparativo-definitivo-jogo-de-tabuada-online-melhores-marcas-frente-a-metodos-t.jpg"
+heroImage: "https://images.pexels.com/photos/7438447/pexels-photo-7438447.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "matemática infantil"
   - "aprendizado online para crianças"

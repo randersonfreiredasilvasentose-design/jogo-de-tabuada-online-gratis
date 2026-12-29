@@ -2,7 +2,7 @@
 title: "Avaliação técnica: Qual Jogo de tabuada online melhores marcas entrega o que promete?"
 description: "Avaliação técnica: Qual Jogo de tabuada online melhores marcas entrega o que promete?"
 pubDate: "2026-12-29"
-heroImage: "/images/avaliacao-tecnica-qual-jogo-de-tabuada-online-melhores-marcas-entrega-o-que-prom.jpg"
+heroImage: "https://images.pexels.com/photos/5412234/pexels-photo-5412234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada"
   - "jogos online"

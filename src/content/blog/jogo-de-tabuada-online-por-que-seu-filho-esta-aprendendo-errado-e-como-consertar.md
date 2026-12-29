@@ -2,7 +2,7 @@
 title: "Jogo de tabuada online: Por que seu filho está aprendendo errado (e como consertar)"
 description: "Jogo de tabuada online: Por que seu filho está aprendendo errado (e como consertar)"
 pubDate: "2026-12-29"
-heroImage: "/images/jogo-de-tabuada-online-por-que-seu-filho-esta-aprendendo-errado-e-como-consertar.jpg"
+heroImage: "https://images.pexels.com/photos/7943979/pexels-photo-7943979.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "matemática básica para crianças"
   - "tabuada online"

@@ -2,7 +2,7 @@
 title: "Sete mitos desvendados sobre o Jogo de tabuada online melhores marcas no mercado atual"
 description: "Sete mitos desvendados sobre o Jogo de tabuada online melhores marcas no mercado atual"
 pubDate: "2026-12-29"
-heroImage: "/images/sete-mitos-desvendados-sobre-o-jogo-de-tabuada-online-melhores-marcas-no-mercado.jpg"
+heroImage: "https://images.pexels.com/photos/30831926/pexels-photo-30831926.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogo de matemática para crianças"

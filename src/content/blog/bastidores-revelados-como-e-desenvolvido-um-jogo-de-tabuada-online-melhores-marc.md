@@ -2,7 +2,7 @@
 title: "Bastidores revelados: Como é desenvolvido um Jogo de tabuada online melhores marcas"
 description: "Bastidores revelados: Como é desenvolvido um Jogo de tabuada online melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/bastidores-revelados-como-e-desenvolvido-um-jogo-de-tabuada-online-melhores-marc.jpg"
+heroImage: "https://images.pexels.com/photos/6623833/pexels-photo-6623833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "matemática infantil"
   - "jogos educativos online"

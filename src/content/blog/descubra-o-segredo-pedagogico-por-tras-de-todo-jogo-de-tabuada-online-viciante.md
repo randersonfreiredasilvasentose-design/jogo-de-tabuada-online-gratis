@@ -2,7 +2,7 @@
 title: "Descubra o segredo pedagógico por trás de todo jogo de tabuada online viciante"
 description: "Descubra o segredo pedagógico por trás de todo jogo de tabuada online viciante"
 pubDate: "2026-12-29"
-heroImage: "/images/descubra-o-segredo-pedagogico-por-tras-de-todo-jogo-de-tabuada-online-viciante.jpg"
+heroImage: "https://images.pexels.com/photos/18548434/pexels-photo-18548434.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogo educativo"

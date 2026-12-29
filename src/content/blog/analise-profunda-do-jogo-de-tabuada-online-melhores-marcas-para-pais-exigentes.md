@@ -2,7 +2,7 @@
 title: "Análise profunda do Jogo de tabuada online melhores marcas para pais exigentes"
 description: "Análise profunda do Jogo de tabuada online melhores marcas para pais exigentes"
 pubDate: "2026-12-29"
-heroImage: "/images/analise-profunda-do-jogo-de-tabuada-online-melhores-marcas-para-pais-exigentes.jpg"
+heroImage: "https://images.pexels.com/photos/30839687/pexels-photo-30839687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "jogos educativos online"

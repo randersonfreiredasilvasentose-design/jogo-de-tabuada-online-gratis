@@ -2,7 +2,7 @@
 title: "Radiografia de mercado: O panorama atual do Jogo de tabuada online melhores marcas"
 description: "Radiografia de mercado: O panorama atual do Jogo de tabuada online melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/radiografia-de-mercado-o-panorama-atual-do-jogo-de-tabuada-online-melhores-marca.jpg"
+heroImage: "https://images.pexels.com/photos/37983582/pexels-photo-37983582.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos de matematica"

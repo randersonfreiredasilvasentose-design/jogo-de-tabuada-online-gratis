@@ -2,7 +2,7 @@
 title: "Vantagens ocultas de utilizar o Jogo de tabuada online melhores marcas no reforço escolar"
 description: "Vantagens ocultas de utilizar o Jogo de tabuada online melhores marcas no reforço escolar"
 pubDate: "2026-12-29"
-heroImage: "/images/vantagens-ocultas-de-utilizar-o-jogo-de-tabuada-online-melhores-marcas-no-reforc.jpg"
+heroImage: "https://images.pexels.com/photos/220055/pexels-photo-220055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos"

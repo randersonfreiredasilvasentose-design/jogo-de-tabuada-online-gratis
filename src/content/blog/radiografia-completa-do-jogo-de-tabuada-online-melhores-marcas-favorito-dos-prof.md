@@ -2,7 +2,7 @@
 title: "Radiografia completa do Jogo de tabuada online melhores marcas favorito dos professores"
 description: "Radiografia completa do Jogo de tabuada online melhores marcas favorito dos professores"
 pubDate: "2026-12-29"
-heroImage: "/images/radiografia-completa-do-jogo-de-tabuada-online-melhores-marcas-favorito-dos-prof.jpg"
+heroImage: "https://images.pexels.com/photos/5905756/pexels-photo-5905756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "ensino matemática crianças"

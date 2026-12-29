@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência para escolher o Jogo de tabuada online melhores marcas sem errar"
 description: "Guia de sobrevivência para escolher o Jogo de tabuada online melhores marcas sem errar"
 pubDate: "2026-12-29"
-heroImage: "/images/guia-de-sobrevivencia-para-escolher-o-jogo-de-tabuada-online-melhores-marcas-sem.jpg"
+heroImage: "https://images.pexels.com/photos/5412110/pexels-photo-5412110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos"

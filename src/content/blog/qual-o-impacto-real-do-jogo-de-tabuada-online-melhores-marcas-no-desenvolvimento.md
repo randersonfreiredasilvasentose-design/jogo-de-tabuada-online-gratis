@@ -2,7 +2,7 @@
 title: "Qual o impacto real do Jogo de tabuada online melhores marcas no desenvolvimento cognitivo?"
 description: "Qual o impacto real do Jogo de tabuada online melhores marcas no desenvolvimento cognitivo?"
 pubDate: "2026-12-29"
-heroImage: "/images/qual-o-impacto-real-do-jogo-de-tabuada-online-melhores-marcas-no-desenvolvimento.jpg"
+heroImage: "https://images.pexels.com/photos/6623833/pexels-photo-6623833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada"
   - "desenvolvimento cognitivo"

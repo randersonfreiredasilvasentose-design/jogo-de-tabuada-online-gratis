@@ -2,7 +2,7 @@
 title: "Polêmicas e verdades sobre o Jogo de tabuada online melhores marcas que lidera as buscas"
 description: "Polêmicas e verdades sobre o Jogo de tabuada online melhores marcas que lidera as buscas"
 pubDate: "2026-12-29"
-heroImage: "/images/polemicas-e-verdades-sobre-o-jogo-de-tabuada-online-melhores-marcas-que-lidera-a.jpg"
+heroImage: "https://images.pexels.com/photos/267371/pexels-photo-267371.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "educação infantil"
