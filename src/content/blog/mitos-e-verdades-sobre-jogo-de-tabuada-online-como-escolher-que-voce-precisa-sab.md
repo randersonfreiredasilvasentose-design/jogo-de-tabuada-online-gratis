@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Jogo de tabuada online como escolher que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Jogo de tabuada online como escolher que Você Precisa Saber"
 pubDate: "2026-12-29"
-heroImage: "/images/mitos-e-verdades-sobre-jogo-de-tabuada-online-como-escolher-que-voce-precisa-sab.jpg"
+heroImage: "https://images.pexels.com/photos/6114952/pexels-photo-6114952.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "jogos pedagógicos"

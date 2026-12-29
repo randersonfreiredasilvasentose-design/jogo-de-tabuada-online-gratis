@@ -2,7 +2,7 @@
 title: "Quanto Custa Jogo de tabuada online como escolher Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Jogo de tabuada online como escolher Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-29"
-heroImage: "/images/quanto-custa-jogo-de-tabuada-online-como-escolher-hoje-e-onde-encontrar-mais-bar.jpg"
+heroImage: "https://images.pexels.com/photos/6028632/pexels-photo-6028632.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogos online de tabuada"
   - "aprendizado matemático divertido"

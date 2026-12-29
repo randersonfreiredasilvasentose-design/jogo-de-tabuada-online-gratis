@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Jogo de tabuada online como escolher na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Jogo de tabuada online como escolher na Prática — Veja o Veredito"
 pubDate: "2026-12-29"
-heroImage: "/images/review-completo-testamos-jogo-de-tabuada-online-como-escolher-na-pratica-veja-o-.jpg"
+heroImage: "https://images.pexels.com/photos/5412108/pexels-photo-5412108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo de tabuada"
   - "ensino online"

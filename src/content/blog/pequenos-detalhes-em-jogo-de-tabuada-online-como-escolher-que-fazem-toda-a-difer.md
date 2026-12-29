@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Jogo de tabuada online como escolher Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Jogo de tabuada online como escolher Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-29"
-heroImage: "/images/pequenos-detalhes-em-jogo-de-tabuada-online-como-escolher-que-fazem-toda-a-difer.jpg"
+heroImage: "https://images.pexels.com/photos/10223868/pexels-photo-10223868.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "matemática educacional"

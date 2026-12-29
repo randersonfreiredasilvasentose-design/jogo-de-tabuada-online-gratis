@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Jogo de tabuada online como escolher Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Jogo de tabuada online como escolher Antes de Fechar Pedido"
 pubDate: "2026-12-29"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-jogo-de-tabuada-online-como-escolher-antes-.jpg"
+heroImage: "https://images.pexels.com/photos/8850706/pexels-photo-8850706.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos matemáticos para crianças"

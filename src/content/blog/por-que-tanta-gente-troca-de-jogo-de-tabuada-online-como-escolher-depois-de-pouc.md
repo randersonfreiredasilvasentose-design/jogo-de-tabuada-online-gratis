@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Jogo de tabuada online como escolher Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Jogo de tabuada online como escolher Depois de Poucos Meses?"
 pubDate: "2026-12-29"
-heroImage: "/images/por-que-tanta-gente-troca-de-jogo-de-tabuada-online-como-escolher-depois-de-pouc.jpg"
+heroImage: "https://images.pexels.com/photos/6940926/pexels-photo-6940926.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada"
   - "jogos de tabuada online"

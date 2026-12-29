@@ -2,7 +2,7 @@
 title: "Alternativas a Jogo de tabuada online como escolher: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Jogo de tabuada online como escolher: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-29"
-heroImage: "/images/alternativas-a-jogo-de-tabuada-online-como-escolher-opcoes-economicas-que-surpre.jpg"
+heroImage: "https://images.pexels.com/photos/30983197/pexels-photo-30983197.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada"
   - "matemática para crianças"

@@ -2,7 +2,7 @@
 title: "Iniciante em Jogo de tabuada online como escolher? Comece por Este Roteiro Simples"
 description: "Iniciante em Jogo de tabuada online como escolher? Comece por Este Roteiro Simples"
 pubDate: "2026-12-29"
-heroImage: "/images/iniciante-em-jogo-de-tabuada-online-como-escolher-comece-por-este-roteiro-simple.jpg"
+heroImage: "https://images.pexels.com/photos/41622586/pexels-photo-41622586.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "educação infantil"

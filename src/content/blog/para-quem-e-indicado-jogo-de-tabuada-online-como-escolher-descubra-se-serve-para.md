@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Jogo de tabuada online como escolher? Descubra se Serve para Você"
 description: "Escolher o melhor jogo online de tabuada para crianças pode ser um desafio. Descubra os critérios práticos e as dicas essenciais antes de tomar uma decisão informada."
 pubDate: "2026-12-29"
-heroImage: "/images/para-quem-e-indicado-jogo-de-tabuada-online-como-escolher-descubra-se-serve-para.jpg"
+heroImage: "https://images.pexels.com/photos/20584534/pexels-photo-20584534.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogo de matematica"

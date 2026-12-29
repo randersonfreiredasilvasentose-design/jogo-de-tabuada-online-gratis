@@ -2,7 +2,7 @@
 title: "Jogo de tabuada online comparativos: qual plataforma acelera o raciocínio em 2024?"
 description: "Jogo de tabuada online comparativos: qual plataforma acelera o raciocínio em 2024?"
 pubDate: "2026-12-29"
-heroImage: "/images/jogo-de-tabuada-online-comparativos-qual-plataforma-acelera-o-raciocinio-em-2024.jpg"
+heroImage: "https://images.pexels.com/photos/5412110/pexels-photo-5412110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "matemática"
   - "educação infantil"

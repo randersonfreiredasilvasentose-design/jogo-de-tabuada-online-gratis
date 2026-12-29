@@ -2,7 +2,7 @@
 title: "Qual Marca de Jogo de tabuada online como escolher Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Jogo de tabuada online como escolher Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-29"
-heroImage: "/images/qual-marca-de-jogo-de-tabuada-online-como-escolher-tem-melhor-assistencia-e-gara.jpg"
+heroImage: "https://images.pexels.com/photos/7505084/pexels-photo-7505084.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada online"
   - "aprendizado matemática crianças"

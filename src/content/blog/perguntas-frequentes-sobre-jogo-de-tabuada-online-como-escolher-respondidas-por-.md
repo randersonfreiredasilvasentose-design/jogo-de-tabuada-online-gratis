@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Jogo de tabuada online como escolher Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Jogo de tabuada online como escolher Respondidas por Especialistas"
 pubDate: "2026-12-29"
-heroImage: "/images/perguntas-frequentes-sobre-jogo-de-tabuada-online-como-escolher-respondidas-por-.jpg"
+heroImage: "https://images.pexels.com/photos/4084279/pexels-photo-4084279.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação Infantil"
   - "Aprendizagem Interativa"

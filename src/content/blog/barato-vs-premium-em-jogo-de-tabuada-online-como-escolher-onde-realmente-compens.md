@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Jogo de tabuada online como escolher: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Jogo de tabuada online como escolher: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-29"
-heroImage: "/images/barato-vs-premium-em-jogo-de-tabuada-online-como-escolher-onde-realmente-compens.jpg"
+heroImage: "https://images.pexels.com/photos/5586639/pexels-photo-5586639.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos de matemática"

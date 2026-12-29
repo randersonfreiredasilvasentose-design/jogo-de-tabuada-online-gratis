@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 8 Destaques em Jogo de tabuada online como escolher"
 description: "Descubra os melhores jogos de tabuada online para crianças. Escolha o mais adequado com nossa análise detalhada e orientações práticas."
 pubDate: "2026-12-29"
-heroImage: "/images/ranking-atualizado-top-8-destaques-em-jogo-de-tabuada-online-como-escolher.jpg"
+heroImage: "https://images.pexels.com/photos/6623833/pexels-photo-6623833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos de aprendizagem"

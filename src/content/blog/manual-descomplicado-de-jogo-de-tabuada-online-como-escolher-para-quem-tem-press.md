@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Jogo de tabuada online como escolher para Quem Tem Pressa"
 description: "Manual Descomplicado de Jogo de tabuada online como escolher para Quem Tem Pressa"
 pubDate: "2026-12-29"
-heroImage: "/images/manual-descomplicado-de-jogo-de-tabuada-online-como-escolher-para-quem-tem-press.jpg"
+heroImage: "https://images.pexels.com/photos/9072332/pexels-photo-9072332.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos matemáticos"
