@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Jogo de tabuada online problemas e soluções Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Jogo de tabuada online problemas e soluções Antes de Fechar Pedido"
 pubDate: "2026-12-29"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-jogo-de-tabuada-online-problemas-e-solucoes.jpg"
+heroImage: "https://images.pexels.com/photos/32975354/pexels-photo-32975354.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogo de tabuada"

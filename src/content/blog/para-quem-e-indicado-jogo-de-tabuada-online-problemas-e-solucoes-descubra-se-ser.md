@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Jogo de tabuada online problemas e soluções? Descubra se Serve para Você"
 description: "Para Quem É Indicado Jogo de tabuada online problemas e soluções? Descubra se Serve para Você"
 pubDate: "2026-12-29"
-heroImage: "/images/para-quem-e-indicado-jogo-de-tabuada-online-problemas-e-solucoes-descubra-se-ser.jpg"
+heroImage: "https://images.pexels.com/photos/7296664/pexels-photo-7296664.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogo interativo matemática"

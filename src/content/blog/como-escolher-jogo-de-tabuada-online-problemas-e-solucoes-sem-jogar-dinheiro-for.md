@@ -2,7 +2,7 @@
 title: "Como Escolher Jogo de tabuada online problemas e soluções Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Jogo de tabuada online problemas e soluções Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-29"
-heroImage: "/images/como-escolher-jogo-de-tabuada-online-problemas-e-solucoes-sem-jogar-dinheiro-for.jpg"
+heroImage: "https://images.pexels.com/photos/35448382/pexels-photo-35448382.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos matemáticos para crianças"

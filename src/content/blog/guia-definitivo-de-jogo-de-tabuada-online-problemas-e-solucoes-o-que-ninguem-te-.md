@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Jogo de tabuada online problemas e soluções: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Jogo de tabuada online problemas e soluções: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-29"
-heroImage: "/images/guia-definitivo-de-jogo-de-tabuada-online-problemas-e-solucoes-o-que-ninguem-te-.jpg"
+heroImage: "https://images.pexels.com/photos/30917904/pexels-photo-30917904.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos"

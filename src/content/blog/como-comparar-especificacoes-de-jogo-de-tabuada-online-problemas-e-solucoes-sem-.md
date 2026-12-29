@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Jogo de tabuada online problemas e soluções Sem Confusão"
 description: "Como Comparar Especificações de Jogo de tabuada online problemas e soluções Sem Confusão"
 pubDate: "2026-12-29"
-heroImage: "/images/como-comparar-especificacoes-de-jogo-de-tabuada-online-problemas-e-solucoes-sem-.jpg"
+heroImage: "https://images.pexels.com/photos/5412110/pexels-photo-5412110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos"

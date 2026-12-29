@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Jogo de tabuada online problemas e soluções: Primeiros Ajustes"
 description: "Descubra os passos necessários para se aproveitar ao máximo do seu jogo de tabuada online. Aprenda a fazer ajustes e tirar o melhor proveito das funcionalidades."
 pubDate: "2026-12-29"
-heroImage: "/images/o-que-fazer-depois-de-comprar-jogo-de-tabuada-online-problemas-e-solucoes-primei.jpg"
+heroImage: "https://images.pexels.com/photos/9278714/pexels-photo-9278714.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "aprendizagem matemática"

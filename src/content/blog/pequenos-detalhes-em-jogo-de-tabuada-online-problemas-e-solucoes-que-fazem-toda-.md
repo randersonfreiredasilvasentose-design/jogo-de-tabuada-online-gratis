@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Jogo de tabuada online problemas e soluções Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Jogo de tabuada online problemas e soluções Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-29"
-heroImage: "/images/pequenos-detalhes-em-jogo-de-tabuada-online-problemas-e-solucoes-que-fazem-toda-.jpg"
+heroImage: "https://images.pexels.com/photos/19826629/pexels-photo-19826629.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos crianças"

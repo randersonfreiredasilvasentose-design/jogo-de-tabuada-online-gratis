@@ -2,7 +2,7 @@
 title: "Iniciante em Jogo de tabuada online problemas e soluções? Comece por Este Roteiro Simples"
 description: "Iniciante em Jogo de tabuada online problemas e soluções? Comece por Este Roteiro Simples"
 pubDate: "2026-12-29"
-heroImage: "/images/iniciante-em-jogo-de-tabuada-online-problemas-e-solucoes-comece-por-este-roteiro.jpg"
+heroImage: "https://images.pexels.com/photos/5412108/pexels-photo-5412108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino infantil"
   - "jogos educativos"

@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Jogo de tabuada online problemas e soluções que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Jogo de tabuada online problemas e soluções que Você Precisa Saber"
 pubDate: "2026-12-29"
-heroImage: "/images/mitos-e-verdades-sobre-jogo-de-tabuada-online-problemas-e-solucoes-que-voce-prec.jpg"
+heroImage: "https://images.pexels.com/photos/6623833/pexels-photo-6623833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos"

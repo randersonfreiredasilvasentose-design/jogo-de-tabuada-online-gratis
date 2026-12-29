@@ -2,7 +2,7 @@
 title: "Alternativas a Jogo de tabuada online problemas e soluções: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Jogo de tabuada online problemas e soluções: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-29"
-heroImage: "/images/alternativas-a-jogo-de-tabuada-online-problemas-e-solucoes-opcoes-economicas-que.jpg"
+heroImage: "https://images.pexels.com/photos/4004174/pexels-photo-4004174.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos físicos"

@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Jogo de tabuada online problemas e soluções"
 description: "Descubra como um jogo de tabuada online pode transformar o aprendizado matemático das crianças. Conheça os benefícios reais e as melhores opções disponíveis."
 pubDate: "2026-12-29"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-jogo-de-tabuada-online-problemas-e-.jpg"
+heroImage: "https://images.pexels.com/photos/14688593/pexels-photo-14688593.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "educação infantil"

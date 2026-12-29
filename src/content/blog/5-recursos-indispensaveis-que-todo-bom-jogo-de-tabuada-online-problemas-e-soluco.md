@@ -2,7 +2,7 @@
 title: "5 Recursos Indispensáveis que Todo Bom Jogo de tabuada online problemas e soluções Precisa Ter"
 description: "5 Recursos Indispensáveis que Todo Bom Jogo de tabuada online problemas e soluções Precisa Ter"
 pubDate: "2026-12-29"
-heroImage: "/images/5-recursos-indispensaveis-que-todo-bom-jogo-de-tabuada-online-problemas-e-soluco.jpg"
+heroImage: "https://images.pexels.com/photos/5412230/pexels-photo-5412230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada"
   - "jogos educativos online"
