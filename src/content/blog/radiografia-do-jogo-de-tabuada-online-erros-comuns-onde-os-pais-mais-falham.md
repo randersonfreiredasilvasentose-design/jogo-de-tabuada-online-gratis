@@ -2,7 +2,7 @@
 title: "Radiografia do jogo de tabuada online erros comuns: onde os pais mais falham."
 description: "Radiografia do jogo de tabuada online erros comuns: onde os pais mais falham."
 pubDate: "2026-12-29"
-heroImage: "/images/radiografia-do-jogo-de-tabuada-online-erros-comuns-onde-os-pais-mais-falham.jpg"
+heroImage: "https://images.pexels.com/photos/5722161/pexels-photo-5722161.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "matematica infantil"

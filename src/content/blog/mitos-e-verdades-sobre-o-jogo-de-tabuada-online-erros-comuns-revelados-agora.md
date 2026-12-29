@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre o jogo de tabuada online erros comuns revelados agora."
 description: "Descubra os mitos e verdades sobre o jogo de tabuada online. Neste artigo revelamos erros comuns para ajudar você a tomar uma decisão informada."
 pubDate: "2026-12-29"
-heroImage: "/images/mitos-e-verdades-sobre-o-jogo-de-tabuada-online-erros-comuns-revelados-agora.jpg"
+heroImage: "https://images.pexels.com/photos/22064490/pexels-photo-22064490.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "matematica-para-crianças"
   - "jogos-educativos-online"

@@ -2,7 +2,7 @@
 title: "Soluções práticas para o jogo de tabuada online erros comuns que travam o raciocínio."
 description: "Descubra soluções práticas para melhorar seu desempenho em jogos de tabuada online e evite os erros comuns que podem travar o raciocínio matemático."
 pubDate: "2026-12-29"
-heroImage: "/images/solucoes-praticas-para-o-jogo-de-tabuada-online-erros-comuns-que-travam-o-racioc.jpg"
+heroImage: "https://images.pexels.com/photos/19813740/pexels-photo-19813740.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "erros comuns em jogos educativos"

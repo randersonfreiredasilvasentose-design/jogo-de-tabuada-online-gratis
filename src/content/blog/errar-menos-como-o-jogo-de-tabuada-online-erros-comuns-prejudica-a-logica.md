@@ -2,7 +2,7 @@
 title: "Errar menos: como o jogo de tabuada online erros comuns prejudica a lógica."
 description: "Errar menos: como o jogo de tabuada online erros comuns prejudica a lógica."
 pubDate: "2026-12-29"
-heroImage: "/images/errar-menos-como-o-jogo-de-tabuada-online-erros-comuns-prejudica-a-logica.jpg"
+heroImage: "https://images.pexels.com/photos/8427378/pexels-photo-8427378.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "desenvolvimento lógico criança"

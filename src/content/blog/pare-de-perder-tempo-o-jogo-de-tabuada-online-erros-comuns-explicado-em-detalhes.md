@@ -2,7 +2,7 @@
 title: "Pare de perder tempo: o jogo de tabuada online erros comuns explicado em detalhes."
 description: "Pare de perder tempo: o jogo de tabuada online erros comuns explicado em detalhes."
 pubDate: "2026-12-29"
-heroImage: "/images/pare-de-perder-tempo-o-jogo-de-tabuada-online-erros-comuns-explicado-em-detalhes.jpg"
+heroImage: "https://images.pexels.com/photos/6248503/pexels-photo-6248503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo de tabuada online"
   - "aprendizagem interativa"

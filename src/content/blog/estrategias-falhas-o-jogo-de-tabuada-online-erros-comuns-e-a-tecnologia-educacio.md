@@ -2,7 +2,7 @@
 title: "Estratégias falhas: o jogo de tabuada online erros comuns e a tecnologia educacional."
 description: "Descubra os erros comuns cometidos ao escolher jogos de tabuada online e como a tecnologia educacional pode melhorar o aprendizado. Dicas práticas para pais e professores."
 pubDate: "2026-12-29"
-heroImage: "/images/estrategias-falhas-o-jogo-de-tabuada-online-erros-comuns-e-a-tecnologia-educacio.jpg"
+heroImage: "https://images.pexels.com/photos/51055/pexels-photo-51055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo online"
   - "aprender tabuada"

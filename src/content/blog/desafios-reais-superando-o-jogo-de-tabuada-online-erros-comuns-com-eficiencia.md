@@ -2,7 +2,7 @@
 title: "Desafios reais: superando o jogo de tabuada online erros comuns com eficiência."
 description: "Desafios reais: superando o jogo de tabuada online erros comuns com eficiência."
 pubDate: "2026-12-29"
-heroImage: "/images/desafios-reais-superando-o-jogo-de-tabuada-online-erros-comuns-com-eficiencia.jpg"
+heroImage: "https://images.pexels.com/photos/8363571/pexels-photo-8363571.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem matemática infantil"
   - "jogos educativos tabuada"

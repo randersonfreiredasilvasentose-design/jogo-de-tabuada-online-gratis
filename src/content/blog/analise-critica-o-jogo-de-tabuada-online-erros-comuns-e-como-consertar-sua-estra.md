@@ -2,7 +2,7 @@
 title: "Análise crítica: o jogo de tabuada online erros comuns e como consertar sua estratégia."
 description: "Análise crítica: o jogo de tabuada online erros comuns e como consertar sua estratégia."
 pubDate: "2026-12-29"
-heroImage: "/images/analise-critica-o-jogo-de-tabuada-online-erros-comuns-e-como-consertar-sua-estra.jpg"
+heroImage: "https://images.pexels.com/photos/5412230/pexels-photo-5412230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo tabuada"
   - "aprendizado matematica crianças"

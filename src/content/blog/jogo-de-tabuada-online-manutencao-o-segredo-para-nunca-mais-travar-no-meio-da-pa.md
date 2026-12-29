@@ -2,7 +2,7 @@
 title: "Jogo de tabuada online manutenção: o segredo para nunca mais travar no meio da partida"
 description: "Jogo de tabuada online manutenção: o segredo para nunca mais travar no meio da partida"
 pubDate: "2026-12-29"
-heroImage: "/images/jogo-de-tabuada-online-manutencao-o-segredo-para-nunca-mais-travar-no-meio-da-pa.jpg"
+heroImage: "https://images.pexels.com/photos/6623833/pexels-photo-6623833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos"

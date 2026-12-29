@@ -2,7 +2,7 @@
 title: "Como dominar a matemática evitando o jogo de tabuada online erros comuns."
 description: "Como dominar a matemática evitando o jogo de tabuada online erros comuns."
 pubDate: "2026-12-29"
-heroImage: "/images/como-dominar-a-matematica-evitando-o-jogo-de-tabuada-online-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/7013241/pexels-photo-7013241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "matematica-para-crianças"
   - "jogo-de-tabuada-online"

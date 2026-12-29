@@ -2,7 +2,7 @@
 title: "Descobrimos o padrão fatal no jogo de tabuada online erros comuns que ninguém comenta."
 description: "Descobrimos o padrão fatal no jogo de tabuada online erros comuns que ninguém comenta."
 pubDate: "2026-12-29"
-heroImage: "/images/descobrimos-o-padrao-fatal-no-jogo-de-tabuada-online-erros-comuns-que-ninguem-co.jpg"
+heroImage: "https://images.pexels.com/photos/41691675/pexels-photo-41691675.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "matematica-infantil"
   - "aprendizado-de-matematica"

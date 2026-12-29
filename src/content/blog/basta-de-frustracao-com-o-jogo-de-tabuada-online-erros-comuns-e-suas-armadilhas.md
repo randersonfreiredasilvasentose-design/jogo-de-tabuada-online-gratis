@@ -2,7 +2,7 @@
 title: "Basta de frustração com o jogo de tabuada online erros comuns e suas armadilhas."
 description: "Descubra os erros comuns e armadilhas ao escolher um jogo de tabuada online eficaz. Escolha o melhor para seu filho sem frustração."
 pubDate: "2026-12-29"
-heroImage: "/images/basta-de-frustracao-com-o-jogo-de-tabuada-online-erros-comuns-e-suas-armadilhas.jpg"
+heroImage: "https://images.pexels.com/photos/9072288/pexels-photo-9072288.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos matemática"

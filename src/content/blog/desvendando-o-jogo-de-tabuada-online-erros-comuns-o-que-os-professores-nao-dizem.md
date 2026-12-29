@@ -2,7 +2,7 @@
 title: "Desvendando o jogo de tabuada online erros comuns: o que os professores não dizem."
 description: "Descubra os segredos por trás dos jogos online de tabuada e evite erros comuns que podem comprometer o aprendizado. Esta é uma leitura essencial para pais e professores."
 pubDate: "2026-12-29"
-heroImage: "/images/desvendando-o-jogo-de-tabuada-online-erros-comuns-o-que-os-professores-nao-dizem.jpg"
+heroImage: "https://images.pexels.com/photos/7015908/pexels-photo-7015908.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada"
   - "jogos educacionais"

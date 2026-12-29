@@ -2,7 +2,7 @@
 title: "Qual a diferença entre praticar certo e o jogo de tabuada online erros comuns?"
 description: "Qual a diferença entre praticar certo e o jogo de tabuada online erros comuns?"
 pubDate: "2026-12-29"
-heroImage: "/images/qual-a-diferenca-entre-praticar-certo-e-o-jogo-de-tabuada-online-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/267367/pexels-photo-267367.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação"
   - "aprendizado matemático"

@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência contra o jogo de tabuada online erros comuns na infância."
 description: "Guia de sobrevivência contra o jogo de tabuada online erros comuns na infância."
 pubDate: "2026-12-29"
-heroImage: "/images/guia-de-sobrevivencia-contra-o-jogo-de-tabuada-online-erros-comuns-na-infancia.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogo educativo para crianças"

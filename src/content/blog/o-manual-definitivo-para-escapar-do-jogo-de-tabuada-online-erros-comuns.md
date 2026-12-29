@@ -2,7 +2,7 @@
 title: "O manual definitivo para escapar do jogo de tabuada online erros comuns."
 description: "Descubra os segredos para escapar dos jogos de tabuada online e melhorar suas habilidades matemáticas com eficiência."
 pubDate: "2026-12-29"
-heroImage: "/images/o-manual-definitivo-para-escapar-do-jogo-de-tabuada-online-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/9072330/pexels-photo-9072330.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "aprendizagem interativa"

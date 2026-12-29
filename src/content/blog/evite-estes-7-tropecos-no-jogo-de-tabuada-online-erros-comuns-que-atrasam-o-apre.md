@@ -2,7 +2,7 @@
 title: "Evite estes 7 tropeços no jogo de tabuada online erros comuns que atrasam o aprendizado."
 description: "Evite estes 7 tropeços no jogo de tabuada online erros comuns que atrasam o aprendizado."
 pubDate: "2026-12-29"
-heroImage: "/images/evite-estes-7-tropecos-no-jogo-de-tabuada-online-erros-comuns-que-atrasam-o-apre.jpg"
+heroImage: "https://images.pexels.com/photos/8472979/pexels-photo-8472979.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado infantil"
   - "tabuada online"

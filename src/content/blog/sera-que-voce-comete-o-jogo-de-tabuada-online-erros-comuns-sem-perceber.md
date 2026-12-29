@@ -2,7 +2,7 @@
 title: "Será que você comete o jogo de tabuada online erros comuns sem perceber?"
 description: "Descubra os principais erros cometidos ao escolher um jogo de tabuada online e aprenda a selecionar uma ferramenta eficiente para melhorar as habilidades matemáticas dos seus filhos ou alunos."
 pubDate: "2026-12-29"
-heroImage: "/images/sera-que-voce-comete-o-jogo-de-tabuada-online-erros-comuns-sem-perceber.jpg"
+heroImage: "https://images.pexels.com/photos/41691675/pexels-photo-41691675.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada online"
   - "jogos educativos matemática"

@@ -2,7 +2,7 @@
 title: "Testamos plataformas para expor o jogo de tabuada online erros comuns mais grave."
 description: "Testamos plataformas para expor o jogo de tabuada online erros comuns mais grave."
 pubDate: "2026-12-29"
-heroImage: "/images/testamos-plataformas-para-expor-o-jogo-de-tabuada-online-erros-comuns-mais-grave.jpg"
+heroImage: "https://images.pexels.com/photos/30831934/pexels-photo-30831934.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada kids"
   - "math playground"

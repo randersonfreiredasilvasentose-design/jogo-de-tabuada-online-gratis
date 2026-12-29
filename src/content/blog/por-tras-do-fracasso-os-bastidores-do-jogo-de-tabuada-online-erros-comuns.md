@@ -2,7 +2,7 @@
 title: "Por trás do fracasso: os bastidores do jogo de tabuada online erros comuns."
 description: "Por trás do fracasso: os bastidores do jogo de tabuada online erros comuns."
 pubDate: "2026-12-29"
-heroImage: "/images/por-tras-do-fracasso-os-bastidores-do-jogo-de-tabuada-online-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/5412230/pexels-photo-5412230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tabuada"
   - "jogo online"
