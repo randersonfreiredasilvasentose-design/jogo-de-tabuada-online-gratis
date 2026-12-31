@@ -7,6 +7,7 @@ tags:
   - "jogo tabuada online"
   - "educação infantil"
   - "jogos educativos"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Iniciantes no mundo dos jogos educativos online podem encontrar uma infinidade de opções para melhorar as habilidades matemáticas das crianças através da tabuada. Se você está procurando maneiras eficazes e divertidas de ensinar a multiplicação aos pequenos, este guia completo vai ajudá-lo a navegar pelas diferentes plataformas disponíveis no mercado.

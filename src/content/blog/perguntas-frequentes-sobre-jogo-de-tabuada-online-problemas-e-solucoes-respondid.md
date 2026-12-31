@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogo de tabuada"
   - "educação matemática crianças"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Pensando em melhorar as habilidades matemáticas dos seus filhos ou alunos através de jogos online? A tabuada pode parecer uma tarefa monótona e entediante para muitas crianças. Mas o que se poderia fazer com a ajuda da tecnologia para tornar essa experiência mais divertida, interativa e eficiente? Especialistas em educação digital trouxeram à luz diversas opções de jogos online gratuitos ou pagos que podem ajudar nessa jornada educacional.

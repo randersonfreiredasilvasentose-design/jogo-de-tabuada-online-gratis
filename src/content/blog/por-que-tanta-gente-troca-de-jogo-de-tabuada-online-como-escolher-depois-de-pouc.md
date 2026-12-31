@@ -8,6 +8,7 @@ tags:
   - "jogos de tabuada online"
   - "educação infantil"
   - "aprendizado matemático"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Por que Tanta Gente Troca de Jogo Online de Tabuada Depois de Poucos Meses?

@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogo de matematica"
   - "aprendizagem matematica"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 ## Entendendo a Importância da Tabuada na Educação Matemática

@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "desenvolvimento lógico criança"
   - "jogos educativos"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Erro menos com tabuada online: como escolher o melhor jogo para desenvolver sua lógica matemática

@@ -7,6 +7,7 @@ tags:
   - "tabuada"
   - "jogos online"
   - "educação infantil"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Ensinar matemática para crianças pode ser uma tarefa desafiadora, especialmente quando se trata de aprender tabuadas. Felizmente, existem diversos jogos online disponíveis que tornam essa aprendizagem divertida e eficaz. No entanto, com tantas opções no mercado, fica difícil escolher o melhor jogo para a criança da sua família.

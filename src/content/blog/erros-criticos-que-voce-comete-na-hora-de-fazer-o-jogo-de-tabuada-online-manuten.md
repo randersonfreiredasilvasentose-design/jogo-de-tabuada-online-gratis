@@ -9,6 +9,7 @@ tags:
   - "aprendizagem"
   - "educação"
   - "crianças"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Erros críticos que você comete na hora de fazer o jogo de tabuada online

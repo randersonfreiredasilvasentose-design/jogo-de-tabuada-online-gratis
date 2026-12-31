@@ -7,6 +7,7 @@ tags:
   - "jogo tabuada online"
   - "educação matemática crianças"
   - "escolha produtos educacionais"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 "Evite arrependimentos ao escolher um jogo de tabuada online. Conheça os 10 erros mais comuns que quase todo mundo comete e descubra como tomar uma decisão informada."

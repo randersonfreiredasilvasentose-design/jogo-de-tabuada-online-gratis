@@ -8,6 +8,7 @@ tags:
   - "Ajustes Iniciais"
   - "Recursos Gamificação"
   - "Configurações Avançadas"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Você comprou um jogo de tabuada online e agora está se perguntando por onde começar? Esse artigo vai te guiar pelo processo de ajuste inicial para que você possa aproveitar ao máximo essa ferramenta educacional. Vamos explorar os primeiros passos a serem dados, as opções disponíveis no mercado atualmente, dicas valiosas e erros comuns que é melhor evitar.

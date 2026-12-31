@@ -7,6 +7,7 @@ tags:
   - "como"
   - "economizar"
   - "compra"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Como economizar na compra do jogo de tabuada online sem abrir mão da qualidade

@@ -7,6 +7,7 @@ tags:
   - "matemática infantil"
   - "aprendizado online para crianças"
   - "tabuada"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Comparar os métodos tradicionais e as novidades do mundo digital na hora de ensinar matemática para crianças pode ser um desafio. Cada abordagem tem suas vantagens e desvantagens. Neste artigo, vamos explorar em detalhes o que você precisa saber antes de escolher entre os métodos convencionais ou os jogos online de tabuada disponíveis no mercado.

@@ -7,6 +7,7 @@ tags:
   - "jogo tabuada online"
   - "educação matemática"
   - "jogos educativos crianças"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 ### Entendendo os Benefícios do Jogo de Tabuada Online

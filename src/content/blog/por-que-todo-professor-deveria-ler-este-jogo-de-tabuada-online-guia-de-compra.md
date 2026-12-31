@@ -7,6 +7,7 @@ tags:
   - "jogo tabuada online"
   - "educação matemática interativa"
   - "ferramentas educacionais digitais"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Por que todo professor deveria ler este Jogo de tabuada online guia de compra

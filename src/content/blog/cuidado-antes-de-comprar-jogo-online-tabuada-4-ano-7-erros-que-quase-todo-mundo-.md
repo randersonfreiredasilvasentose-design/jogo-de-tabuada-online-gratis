@@ -7,6 +7,7 @@ tags:
   - "ensino fundamental"
   - "matemática para crianças"
   - "jogos educativos online"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Quando o assunto é adquirir um jogo online para ajudar os alunos do quarto ano com tabuada e matemática em geral, muitos pais e professores acabam cometendo erros que podem comprometer a eficácia da aprendizagem. Antes de tomar uma decisão precipitada, analise bem as opções disponíveis no mercado e evite cair nas armadilhas mais comuns.

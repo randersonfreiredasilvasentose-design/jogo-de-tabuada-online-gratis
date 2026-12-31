@@ -7,6 +7,7 @@ tags:
   - "educação online"
   - "jogos educativos"
   - "tabuada"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Metodologias por trás de cada Jogo de tabuada online comparativos no mercado atual

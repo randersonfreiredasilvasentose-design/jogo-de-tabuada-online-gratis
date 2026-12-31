@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogo de tabuada"
   - "aprendizagem matemática"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Será que vale a pena investir tempo no jogo de tabuada online manutenção preventivo?

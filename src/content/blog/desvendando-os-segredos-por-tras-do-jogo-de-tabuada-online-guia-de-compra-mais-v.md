@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos matemática crianças"
   - "educação infantil"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Se você é pai ou mãe, professor(a) ou responsável por crianças que estão iniciando no aprendizado da matemática básica, certamente já deve ter se perguntado como tornar o processo mais divertido e eficaz. A tabuada pode ser um desafio para os pequenos, mas a tecnologia traz soluções inovadoras: jogos de tabuada online que transformam aprendizagem em diversão.

@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos educativos crianças"
   - "desenvolvimento matemático infância"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Erros críticos que você comete ao escolher um jogo de tabuada online e como evitar

@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/6623833/pexels-photo-6623833.jpeg?a
 tags:
   - "jogo tabuada online"
   - "aprender matematica divertido"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Melhore seu desempenho na matemática com dicas práticas para aproveitar ao máximo os jogos de tabuada online. Descubra como resolver problemas e maximizar o tempo de estudo.

@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos educativos"
   - "educação matemática"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Seguir com os estudos matemáticos durante as férias escolares pode ser uma tarefa desafiadora. No entanto, encontrar um jogo de tabuada online que mantenha o interesse e a motivação é fundamental para evitar o esquecimento do conteúdo aprendido ao longo do ano letivo. Ao contrário das tradicionais cartilhas ou cadernos de atividades estagnados nos armários da sala de aula, os jogos interativos são uma ferramenta indispensável no arsenal educacional contemporâneo.

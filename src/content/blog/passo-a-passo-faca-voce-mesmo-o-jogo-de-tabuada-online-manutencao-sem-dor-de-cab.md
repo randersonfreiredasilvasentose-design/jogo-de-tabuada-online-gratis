@@ -7,6 +7,7 @@ tags:
   - "jogos online"
   - "tabuada"
   - "educação infantil"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Passando pelo complicado processo de criar um jogo de tabuada online para os seus filhos? Não se preocupe mais! Este guia detalhado irá guiá-lo passo a passo pela criação e manutenção do seu próprio jogo educativo. Com dicas práticas, comparações úteis e erros comuns a evitar, você será capaz de criar um recurso online que auxiliará os seus pequenos na aprendizagem matemática sem enfrentar as dores de cabeça típicas deste processo.

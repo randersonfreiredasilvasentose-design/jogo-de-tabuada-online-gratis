@@ -7,6 +7,7 @@ tags:
   - "jogos online de tabuada"
   - "educação infantil"
   - "aprendizado matemático"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Batalhando pela melhor experiência educacional online para seu filho? Neste artigo, exploraremos os jogos de tabuada disponíveis na internet e avaliaremos suas interfaces em termos de usabilidade para crianças. Descubra quais são as melhores opções no mercado e tome a decisão mais informada possível.

@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos de aprendizagem gratuitos"
   - "educação matemática"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Está procurando um jogo online que ensine tabuada de maneira eficiente e divertida? Você já deve ter se perguntado se é possível encontrar uma opção boa e econômica. Neste guia completo sobre jogos de tabuada gratuitos ou com preços acessíveis, vamos analisar as melhores alternativas para aprender matemática sem gastar muito.

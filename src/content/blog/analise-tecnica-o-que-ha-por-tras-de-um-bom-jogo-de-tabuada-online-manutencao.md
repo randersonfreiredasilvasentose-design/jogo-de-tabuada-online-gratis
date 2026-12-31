@@ -7,6 +7,7 @@ tags:
   - "jogo tabuada"
   - "app matemática kids"
   - "aprendizagem eficaz"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Meta descrição persuasiva de um bom jogo de tabuada online para manutenção e aprendizado eficiente.

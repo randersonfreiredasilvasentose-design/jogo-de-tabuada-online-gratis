@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos educativos"
   - "ensino matemática crianças"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Erros comuns ao usar jogos online para aprender tabuada que podem reduzir sua vida útil e comprometer seu aprendizado

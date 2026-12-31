@@ -7,6 +7,7 @@ tags:
   - "jogo de tabuada online"
   - "aprendizagem interativa"
   - "educação matemática"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 [A evolução da tabuada online e como evitar os erros comuns que podem comprometer seu aprendizado.]

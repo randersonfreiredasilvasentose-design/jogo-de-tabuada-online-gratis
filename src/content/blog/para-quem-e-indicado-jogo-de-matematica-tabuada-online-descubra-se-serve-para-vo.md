@@ -7,6 +7,7 @@ tags:
   - "matematica"
   - "ensino infantil"
   - "jogos educativos"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Jogos online gratuitos para aprender matemática são uma ótima maneira de tornar o aprendizado divertido e eficaz. A tabuada é um dos primeiros conceitos matemáticos que as crianças precisam dominar e jogos de tabuada podem ser a chave para fazer isso sem estresse ou pressão excessiva sobre os estudantes.

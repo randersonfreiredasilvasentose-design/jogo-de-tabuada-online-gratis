@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/8014594/pexels-photo-8014594.jpeg?a
 tags:
   - "tabuada do dino bom e barato"
   - "jogo online educativo matemática crianças"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Jogos online educativos como o tabuada do dino Bom e Barato têm se tornado cada vez mais populares entre professores e pais que buscam maneiras divertidas de ensinar matemática a crianças. No entanto, com tantas opções disponíveis no mercado, pode ser difícil escolher um bom jogo sem gastar muito dinheiro.

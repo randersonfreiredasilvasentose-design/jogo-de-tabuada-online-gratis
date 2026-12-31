@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos de matematica"
   - "aprendizado interativo"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Jogos educativos online têm ganhado destaque no cenário pedagógico ao oferecer uma alternativa inovadora e interativa para o aprendizado de matemática. O jogo da tabuada em formato digital não é apenas um entretenimento para crianças, mas também uma ferramenta eficaz na melhoria das habilidades matemáticas dos pequenos, tornando a prática de operações aritméticas mais prazerosa e acessível.

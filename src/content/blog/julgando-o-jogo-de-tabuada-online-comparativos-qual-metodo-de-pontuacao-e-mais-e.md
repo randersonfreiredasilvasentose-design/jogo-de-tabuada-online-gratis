@@ -7,6 +7,7 @@ tags:
   - "educação infantil"
   - "jogos educativos"
   - "tabuada"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Aprimorar habilidades matemáticas em crianças pode ser um desafio para pais e educadores. A busca por métodos eficientes de ensino da tabuada tem levado muitos a optarem pelo recurso dos jogos online dedicados ao tema, que combinam diversão com aprendizagem. No entanto, uma decisão crucial no momento do download ou compra é escolher o método de pontuação mais adequado para os objetivos pedagógicos e interesses individuais das crianças envolvidas.

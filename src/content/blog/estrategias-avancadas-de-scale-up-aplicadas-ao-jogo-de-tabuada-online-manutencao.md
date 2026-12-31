@@ -8,6 +8,7 @@ tags:
   - "tabuada"
   - "games educativos"
   - "aprendizagem matemática"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Estratégias avançadas para impulsionar seu negócio com jogos educativos online de tabuada

@@ -5,6 +5,7 @@ pubDate: 2026-12-29
 heroImage: "/recommended-comfort.jpg"
 category: "Dicas"
 author: "Redação Gerador Ninja"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 ## Como começar a escolher os melhores itens sobre Jogo de tabuada online

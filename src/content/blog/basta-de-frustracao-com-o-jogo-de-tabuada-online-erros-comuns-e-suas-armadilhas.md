@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos educativos matemática"
   - "educação infantil matemática"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Se você é pai ou mãe preocupado(a) em dar a seus filhos uma base sólida na matemática, já deve ter se perguntado como encontrar um jogo de tabuada online que realmente funcione e seja divertido ao mesmo tempo. No entanto, entre tantas opções disponíveis no mercado digital, é fácil cair em armadilhas ou cometer erros durante a escolha do produto certo para o seu filho.

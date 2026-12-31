@@ -7,6 +7,7 @@ tags:
   - "jogo online tabuada"
   - "aprendizado matemático crianças"
   - "educação interativa"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Ao buscar por jogos de tabuada online gratuitos ou pagos, é fácil se sentir confuso diante das inúmeras opções disponíveis. No entanto, a decisão certa não deve ser apenas baseada no preço, mas também nas funcionalidades e recursos que vão auxiliar na aprendizagem eficiente dos números para as crianças.

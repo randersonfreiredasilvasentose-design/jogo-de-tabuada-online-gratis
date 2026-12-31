@@ -8,6 +8,7 @@ tags:
   - "tabuada"
   - "educação infantil"
   - "matemática"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Avaliando Jogo de Tabuada Online: Como Escolher o Melhor para Seu Filho

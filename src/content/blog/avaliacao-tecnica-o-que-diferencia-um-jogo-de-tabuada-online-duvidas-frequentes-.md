@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "matemática infantil"
   - "jogos pedagógicos"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Avaliando Jogo de Tabuada Online para Educação Infantil e Ensino Fundamental

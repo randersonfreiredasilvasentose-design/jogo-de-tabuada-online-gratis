@@ -7,6 +7,7 @@ tags:
   - "matemática básica para crianças"
   - "tabuada online"
   - "jogos educacionais digitais"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Metade dos professores concordam que os alunos estão perdendo o contato com as habilidades matemáticas básicas devido ao excesso de uso de jogos educacionais digitais. Com a explosão da tecnologia na sala de aula e no lar, é crucial avaliar se esses recursos realmente auxiliam ou prejudicam a aprendizagem dos pequenos.

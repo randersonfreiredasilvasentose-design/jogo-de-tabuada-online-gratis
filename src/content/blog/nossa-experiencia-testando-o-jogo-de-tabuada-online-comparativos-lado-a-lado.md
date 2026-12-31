@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/10355568/pexels-photo-10355568.jpeg
 tags:
   - "jogo tabuada online"
   - "aprender matematica crianças"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Como pai e educador apaixonado por tecnologia, sempre busco maneiras inovadoras de tornar o aprendizado divertido para as crianças. A matemática é um tópico crucial que pode ser desafiador para alguns jovens estudantes, especialmente a tabuada. Felizmente, existem muitos jogos online disponíveis hoje em dia que transformam essa matéria complexa em algo excitante e prazeroso.

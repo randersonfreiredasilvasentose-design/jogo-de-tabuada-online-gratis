@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos educativos físicos"
   - "aplicativos gratuitos matemática"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Alternativas econômicas e eficazes para o Jogo de tabuada online que irão surpreender você

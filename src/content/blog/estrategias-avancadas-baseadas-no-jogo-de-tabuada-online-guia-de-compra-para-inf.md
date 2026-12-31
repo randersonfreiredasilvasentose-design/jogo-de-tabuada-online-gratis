@@ -7,6 +7,7 @@ tags:
   - "jogo de tabuada online"
   - "infoprodutos educativos"
   - "aprendizagem matemática"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Estratégias avançadas baseadas no jogo de tabuada online para infoprodutos

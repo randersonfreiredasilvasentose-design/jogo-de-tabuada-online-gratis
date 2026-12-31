@@ -7,6 +7,7 @@ tags:
   - "matemática infantil"
   - "jogos pedagógicos online"
   - "aprendizagem interativa"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Jogos online de tabuada são uma excelente maneira de aprender e se divertir ao mesmo tempo. No entanto, muitas pessoas cometem erros que podem prejudicar a experiência do jogo e reduzir significativamente sua vida útil. Esses problemas vão desde escolher um site inadequado até negligenciar as configurações básicas antes de começar a jogar.

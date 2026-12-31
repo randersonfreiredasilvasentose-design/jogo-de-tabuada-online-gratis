@@ -7,6 +7,7 @@ tags:
   - "matemática infantil"
   - "jogos pedagógicos online"
   - "tabuada do 3"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Quando se trata de aprender matemática, especialmente algo tão fundamental como as tabuadas, muitas pessoas recorrem a jogos online como ferramenta pedagógica. O jogo da tabuada do 3 é um exemplo popular que ajuda crianças e adultos a memorizar rapidamente esses números cruciais. No entanto, com tantas opções disponíveis no mercado digital, pode ser difícil decidir entre uma versão barata ou premium desse tipo de aplicativo educacional.

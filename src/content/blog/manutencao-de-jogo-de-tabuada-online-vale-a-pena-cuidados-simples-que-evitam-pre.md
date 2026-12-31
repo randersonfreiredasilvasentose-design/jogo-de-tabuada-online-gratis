@@ -8,6 +8,7 @@ tags:
   - "educação matemática"
   - "jogos educativos"
   - "controle parental"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Manter um jogo online dedicado à tabuada não é apenas uma questão de diversão educacional para crianças. É também uma tarefa que exige cuidados e conhecimento para garantir a melhor experiência possível sem comprometer o orçamento familiar ou a segurança digital dos pequenos usuários.

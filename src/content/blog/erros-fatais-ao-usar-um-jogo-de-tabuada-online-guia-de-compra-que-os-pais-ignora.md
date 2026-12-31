@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogo educativo matemática"
   - "aprendizado interativo criança"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Com a crescente popularidade dos jogos educativos na internet, muitas famílias têm optado por recursos interativos como o Jogo de Tabuada Online para ajudar nos estudos matemáticos das crianças. No entanto, essa escolha não é tão simples quanto parece e requer uma análise cuidadosa antes da aquisição ou do uso.

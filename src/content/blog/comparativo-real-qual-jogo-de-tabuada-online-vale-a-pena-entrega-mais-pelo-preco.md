@@ -7,6 +7,7 @@ tags:
   - "comparativo"
   - "real"
   - "qual"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 ### Introdução

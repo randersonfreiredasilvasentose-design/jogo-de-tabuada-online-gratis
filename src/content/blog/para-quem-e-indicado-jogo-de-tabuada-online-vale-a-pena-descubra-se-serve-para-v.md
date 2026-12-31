@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos matemáticos para crianças"
   - "aprendizagem de matemática"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Para quem é indicado um jogo online de tabuada? Descubra se serve para você

@@ -7,6 +7,7 @@ tags:
   - "mitos"
   - "verdades"
   - "sobre"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Mitos e verdades sobre o Jogo de tabuada online guia de compra revelados por especialistas

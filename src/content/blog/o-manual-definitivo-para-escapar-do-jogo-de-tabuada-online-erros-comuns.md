@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "aprendizagem interativa"
   - "educação infantil"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 ## Entendendo o Jogo de Tabuada Online

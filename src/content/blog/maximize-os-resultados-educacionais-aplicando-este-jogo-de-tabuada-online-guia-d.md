@@ -9,6 +9,7 @@ tags:
   - "标签3"
   - "标签4"
   - "标签5"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 [Aumente as habilidades matemáticas do seu filho com o jogo de tabuada online perfeito para ele. Descubra como escolher a melhor opção e maximize os resultados educacionais.]

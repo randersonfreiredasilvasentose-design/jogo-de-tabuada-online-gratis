@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "aprendizagem matemática"
   - "jogos educacionais"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Depois que você adquiriu um jogo de tabuada online, seja pela sua praticidade ou eficácia na aprendizagem matemática, é hora de começar a explorar todos os recursos disponíveis para maximizar seu potencial. Afinal, comprar não significa apenas pagar por algo; implica em aprender a utilizá-lo adequadamente e tirar o máximo proveito da experiência.

@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "educação infantil"
   - "interatividade educacional"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Critérios essenciais ignorados na hora de seguir um Jogo de tabuada online guia de compra

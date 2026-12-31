@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos educativos crianças"
   - "matemática interativa"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Pequenos Detalhes em Jogo de Tabuada Online Problemas e Soluções Que Fazem Toda a Diferença no Uso

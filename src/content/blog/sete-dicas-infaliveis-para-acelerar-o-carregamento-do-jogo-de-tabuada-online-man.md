@@ -8,6 +8,7 @@ tags:
   - "jogos educativos"
   - "velocidade de jogo"
   - "otimização de desempenho"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Sete dicas infalíveis para acelerar o carregamento do jogo de tabuada online

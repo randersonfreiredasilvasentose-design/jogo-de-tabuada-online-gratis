@@ -8,6 +8,7 @@ tags:
   - "aprender tabuada"
   - "educação infantil"
   - "ferramenta pedagógica"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 ### Entendendo os Benefícios da Tecnologia Educacional

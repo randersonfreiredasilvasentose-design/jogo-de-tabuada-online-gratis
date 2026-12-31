@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos educativos para crianças"
   - "aprendizagem matemática divertida"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Aprimore o aprendizado matemático dos seus filhos com um jogo online de tabuada que seja divertido e eficaz. Descubra neste artigo tudo o que você precisa saber para fazer a escolha certa.

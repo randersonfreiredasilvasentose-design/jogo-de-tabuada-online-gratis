@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogo de matemática para crianças"
   - "educação em casa"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 [Aprenda os fatos sobre o jogo de tabuada online e desvende mitos comuns que circulam na internet. Dê um passo além das crenças populares e descubra as melhores marcas para estimular a aprendizagem matemática dos seus filhos ou alunos.]

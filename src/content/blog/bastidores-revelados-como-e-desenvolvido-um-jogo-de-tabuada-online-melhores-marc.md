@@ -7,6 +7,7 @@ tags:
   - "matemática infantil"
   - "jogos educativos online"
   - "tabuada crianças"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 A matemática é uma disciplina fundamental na formação escolar e muitos professores optam por métodos divertidos para ensinar os conceitos básicos como a tabuada. Jogo de tabuada online se tornou um recurso cada vez mais popular nesse sentido, pois permite que as crianças aprendam matemática com brincadeiras interativas sem sair da sala de aula ou do conforto de casa.

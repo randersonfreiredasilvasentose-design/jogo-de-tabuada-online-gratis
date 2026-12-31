@@ -7,6 +7,7 @@ tags:
   - "jogo de tabuada"
   - "aprendizagem matemática online"
   - "educação infantil"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Jogos educativos online têm ganhado cada vez mais espaço na rotina das crianças e adolescentes brasileiros. Entre eles, os jogos de tabuada gratuitos estão entre as opções mais populares para ajudar no desenvolvimento matemático dos estudantes. No entanto, ao escolher um jogo de tabuada gratuito online, é preciso ter cuidado com mitos que circulam na internet e tomar decisões informadas sobre o que realmente importa em termos de qualidade educacional.

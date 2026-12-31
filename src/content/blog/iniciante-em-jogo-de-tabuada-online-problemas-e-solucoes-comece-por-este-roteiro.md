@@ -8,6 +8,7 @@ tags:
   - "jogos educativos"
   - "tabuada kids"
   - "math blaster online"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Iniciantes no universo dos jogos educativos online podem se sentir desorientados ao tentar escolher um jogo de tabuada adequado para os pequenos. Afinal, com tantas opções disponíveis na internet, como saber qual é a melhor e mais eficaz? Esse roteiro foi criado justamente para ajudá-lo nessa jornada.

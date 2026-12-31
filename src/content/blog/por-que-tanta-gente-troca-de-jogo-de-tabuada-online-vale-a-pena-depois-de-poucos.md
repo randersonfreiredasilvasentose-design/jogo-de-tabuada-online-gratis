@@ -7,6 +7,7 @@ tags:
   - "educação infantil"
   - "jogos educativos online"
   - "tabuada"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Por que tanta gente troca de jogo de tabuada online depois de poucos meses? 

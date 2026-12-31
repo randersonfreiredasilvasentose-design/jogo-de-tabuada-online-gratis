@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos educativos para crianças"
   - "aprendizagem matemática"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Aprimorando o Aprendizado Matemático da Criança com Jogo Tabuada Online

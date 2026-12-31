@@ -8,6 +8,7 @@ tags:
   - "jogos online tabuada"
   - "aprendizado adaptativo"
   - "gamificação na educação"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Aprender a multiplicar é uma das habilidades fundamentais na educação matemática, crucial desde as primeiras séries escolares até o ensino médio. No entanto, memorizar os resultados da tabuada pode ser um desafio para muitos alunos, especialmente aqueles que têm dificuldade em concentração ou são mais propensos a se cansar rapidamente com tarefas repetitivas e sem graça.

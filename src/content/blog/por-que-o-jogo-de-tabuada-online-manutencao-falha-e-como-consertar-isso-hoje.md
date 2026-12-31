@@ -8,6 +8,7 @@ tags:
   - "jogo educativo"
   - "matemática infantil"
   - "aprendizagem online"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Por que o jogo de tabuada online manutenção falha e como consertar isso hoje

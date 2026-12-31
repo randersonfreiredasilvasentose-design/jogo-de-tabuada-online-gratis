@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos de aprendizagem"
   - "educação matemática crianças"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 ## Introdução

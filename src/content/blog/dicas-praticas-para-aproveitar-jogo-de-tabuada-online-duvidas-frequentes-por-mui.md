@@ -7,6 +7,7 @@ tags:
   - "jogo de tabuada"
   - "aprendizado online"
   - "educação matemática"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 [Crianças e adultos podem aprender matemática de forma divertida com jogos online. Aprenda como escolher o melhor jogo de tabuada online que atenda às suas necessidades.]

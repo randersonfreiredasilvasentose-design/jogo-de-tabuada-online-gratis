@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "jogos educativos matemática"
   - "aprendizado crianças"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Será que você comete o jogo de tabuada online erros comuns sem perceber?

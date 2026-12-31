@@ -7,6 +7,7 @@ tags:
   - "tabuada online"
   - "aprendizado matemática crianças"
   - "educação interativa"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Ensinar matemática para crianças pode ser um desafio que requer paciência e criatividade. A tabuada é uma das partes mais fundamentais do aprendizado de matemática e a prática constante é essencial para fixar os conceitos básicos de multiplicação, divisão, adição e subtração em mente dos estudantes jovens.

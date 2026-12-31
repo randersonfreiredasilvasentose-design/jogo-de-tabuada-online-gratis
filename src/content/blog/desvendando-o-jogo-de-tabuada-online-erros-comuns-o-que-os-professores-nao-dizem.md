@@ -7,6 +7,7 @@ tags:
   - "tabuada"
   - "jogos educacionais"
   - "matemática básica"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Muitas vezes, a tecnologia se torna uma aliada inestimável no processo educacional, especialmente quando falamos da matemática básica como as operações de tabuada. Os jogos online são ferramentas eficazes que auxiliam na fixação dos conceitos e estimulam o interesse das crianças pela aprendizagem.

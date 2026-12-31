@@ -7,6 +7,7 @@ tags:
   - "tabuada"
   - "matemática para crianças"
   - "educação online"
+affiliateLink: "https://go.hotmart.com/U109276307A?src=app"
 ---
 
 Jogos online para aprender tabuada são populares entre professores e pais que buscam métodos inovadores de ensino. Mas será que eles realmente oferecem o melhor valor? Há alternativas econômicas disponíveis no mercado que podem surpreendê-lo com suas funcionalidades avançadas, sem comprometer a qualidade educacional.
